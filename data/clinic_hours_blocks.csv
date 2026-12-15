@@ -1449,10 +1449,36 @@ Bukit Panjang,OneCare Clinic Senja 643,Thurs,18:00,21:00,1080,1260,False,6:00pm 
 Bukit Panjang,OneCare Clinic Senja 643,Fri,18:00,21:00,1080,1260,False,6:00pm - 9:00pm
 Bukit Panjang,OneCare Clinic Senja 643,Sat,18:00,21:00,1080,1260,False,6:00pm - 9:00pm
 Bukit Panjang,OneCare Clinic Senja 643,Sun,18:00,21:00,1080,1260,False,6:00pm - 9:00pm
+Bukit Panjang,OneCare Clinic (Bukit Panjang Segar),Mon,08:00,15:00,480,900,False,8:00am - 3:00pm
+Bukit Panjang,OneCare Clinic (Bukit Panjang Segar),Mon,17:00,22:00,1020,1320,False,5:00pm - 10:00pm
+Bukit Panjang,OneCare Clinic (Bukit Panjang Segar),Tues,08:00,15:00,480,900,False,8:00am - 3:00pm
+Bukit Panjang,OneCare Clinic (Bukit Panjang Segar),Tues,17:00,21:00,1020,1260,False,5:00pm - 9:00pm
+Bukit Panjang,OneCare Clinic (Bukit Panjang Segar),Wed,08:00,15:00,480,900,False,8:00am - 3:00pm
+Bukit Panjang,OneCare Clinic (Bukit Panjang Segar),Wed,17:00,21:00,1020,1260,False,5:00pm - 9:00pm
+Bukit Panjang,OneCare Clinic (Bukit Panjang Segar),Thurs,08:00,15:00,480,900,False,8:00am - 3:00pm
+Bukit Panjang,OneCare Clinic (Bukit Panjang Segar),Thurs,17:00,21:00,1020,1260,False,5:00pm - 9:00pm
+Bukit Panjang,OneCare Clinic (Bukit Panjang Segar),Fri,08:00,15:00,480,900,False,8:00am - 3:00pm
+Bukit Panjang,OneCare Clinic (Bukit Panjang Segar),Fri,17:00,21:00,1020,1260,False,5:00pm - 9:00pm
+Bukit Panjang,OneCare Clinic (Bukit Panjang Segar),Sat,08:00,15:00,480,900,False,8:00am - 3:00pm
+Bukit Panjang,OneCare Clinic (Bukit Panjang Segar),Sat,18:00,21:30,1080,1290,False,6:00pm - 9:30pm
+Bukit Panjang,OneCare Clinic (Bukit Panjang Segar),Sun,08:00,15:00,480,900,False,8:00am - 3:00pm
+Bukit Panjang,OneCare Clinic (Bukit Panjang Segar),Sun,18:00,21:30,1080,1290,False,6:00pm - 9:30pm
 Bukit Panjang,Petir Family Clinic,Mon,08:30,13:30,510,810,False,8:30am - 1:30pm
+Bukit Panjang,Petir Family Clinic,Mon,14:00,17:00,840,1020,False,2:00pm - 5:00pm
+Bukit Panjang,Petir Family Clinic,Mon,18:00,21:00,1080,1260,False,6:00pm - 9:00pm
 Bukit Panjang,Petir Family Clinic,Tues,08:30,13:30,510,810,False,8:30am - 1:30pm
+Bukit Panjang,Petir Family Clinic,Tues,14:00,17:00,840,1020,False,2:00pm - 5:00pm
+Bukit Panjang,Petir Family Clinic,Tues,18:00,21:00,1080,1260,False,6:00pm - 9:00pm
 Bukit Panjang,Petir Family Clinic,Wed,08:30,13:30,510,810,False,8:30am - 1:30pm
+Bukit Panjang,Petir Family Clinic,Wed,14:00,17:00,840,1020,False,2:00pm - 5:00pm
+Bukit Panjang,Petir Family Clinic,Wed,18:00,21:00,1080,1260,False,6:00pm - 9:00pm
 Bukit Panjang,Petir Family Clinic,Thurs,08:30,13:30,510,810,False,8:30am - 1:30pm
+Bukit Panjang,Petir Family Clinic,Thurs,14:00,17:00,840,1020,False,2:00pm - 5:00pm
+Bukit Panjang,Petir Family Clinic,Thurs,18:00,21:00,1080,1260,False,6:00pm - 9:00pm
+Bukit Panjang,Petir Family Clinic,Fri,08:30,13:30,510,810,False,8:30am - 1:30pm
+Bukit Panjang,Petir Family Clinic,Fri,14:00,17:00,840,1020,False,2:00pm - 5:00pm
+Bukit Panjang,Petir Family Clinic,Sat,08:30,12:30,510,750,False,8:30am - 12:30pm
+Bukit Panjang,Petir Family Clinic,Sun,08:30,12:30,510,750,False,8:30am - 12:30pm
 Bukit Panjang,RC’S Family Clinic,Mon,08:00,15:00,480,900,False,8:00am - 3:00pm
 Bukit Panjang,RC’S Family Clinic,Tues,08:00,15:00,480,900,False,8:00am - 3:00pm
 Bukit Panjang,RC’S Family Clinic,Wed,08:00,15:00,480,900,False,8:00am - 3:00pm
@@ -1736,6 +1762,19 @@ Choa Chu Kang,Life Vista Medical Clinic (MRT),Thurs,08:00,21:00,480,1260,False,8
 Choa Chu Kang,Life Vista Medical Clinic (MRT),Fri,08:00,21:00,480,1260,False,8:00am - 9:00pm
 Choa Chu Kang,Life Vista Medical Clinic (MRT),Sat,08:00,21:00,480,1260,False,8:00am - 9:00pm
 Choa Chu Kang,Life Vista Medical Clinic (MRT),Sun,08:00,21:00,480,1260,False,8:00am - 9:00pm
+Choa Chu Kang,OneCare Clinic (Choa Chu Kang),Mon,08:00,15:00,480,900,False,8:00am - 3:00pm
+Choa Chu Kang,OneCare Clinic (Choa Chu Kang),Mon,18:00,21:30,1080,1290,False,6:00pm - 9:30pm
+Choa Chu Kang,OneCare Clinic (Choa Chu Kang),Tues,08:00,15:00,480,900,False,8:00am - 3:00pm
+Choa Chu Kang,OneCare Clinic (Choa Chu Kang),Tues,18:00,21:00,1080,1260,False,6:00pm - 9:00pm
+Choa Chu Kang,OneCare Clinic (Choa Chu Kang),Wed,08:00,15:00,480,900,False,8:00am - 3:00pm
+Choa Chu Kang,OneCare Clinic (Choa Chu Kang),Wed,18:00,21:00,1080,1260,False,6:00pm - 9:00pm
+Choa Chu Kang,OneCare Clinic (Choa Chu Kang),Thurs,08:00,15:00,480,900,False,8:00am - 3:00pm
+Choa Chu Kang,OneCare Clinic (Choa Chu Kang),Thurs,18:00,21:00,1080,1260,False,6:00pm - 9:00pm
+Choa Chu Kang,OneCare Clinic (Choa Chu Kang),Fri,08:00,15:00,480,900,False,8:00am - 3:00pm
+Choa Chu Kang,OneCare Clinic (Choa Chu Kang),Fri,18:00,21:00,1080,1260,False,6:00pm - 9:00pm
+Choa Chu Kang,OneCare Clinic (Choa Chu Kang),Sat,08:00,12:00,480,720,False,8:00am - 12:00pm
+Choa Chu Kang,OneCare Clinic (Choa Chu Kang),Sun,08:00,12:00,480,720,False,8:00am - 12:00pm
+Choa Chu Kang,OneCare Clinic (Choa Chu Kang),Sun,18:00,21:00,1080,1260,False,6:00pm - 9:00pm
 Choa Chu Kang,OneCare Clinic (Keat Hong LRT),Mon,08:00,15:00,480,900,False,8:00am - 3:00pm
 Choa Chu Kang,OneCare Clinic (Keat Hong LRT),Mon,18:00,21:00,1080,1260,False,6:00pm - 9:00pm
 Choa Chu Kang,OneCare Clinic (Keat Hong LRT),Tues,08:00,15:00,480,900,False,8:00am - 3:00pm
@@ -2100,15 +2139,13 @@ Geylang,C3 Family Clinic @ Aljunied Crescent,PH,07:30,13:30,450,810,False,7:30am
 Geylang,Frontier Medical (Geylang),Mon,08:30,12:30,510,750,False,8:30am - 12:30pm
 Geylang,Frontier Medical (Geylang),Mon,13:30,16:30,810,990,False,1:30pm - 4:30pm
 Geylang,Frontier Medical (Geylang),Mon,17:30,20:00,1050,1200,False,5:30pm - 8:00pm
+Geylang,Frontier Medical (Geylang),Mon,08:30,12:30,510,750,False,8:30am - 12:30pm
+Geylang,Frontier Medical (Geylang),Mon,13:30,16:30,810,990,False,1:30pm - 4:30pm
 Geylang,Frontier Medical (Geylang),Tues,08:30,12:30,510,750,False,8:30am - 12:30pm
 Geylang,Frontier Medical (Geylang),Tues,13:30,16:30,810,990,False,1:30pm - 4:30pm
 Geylang,Frontier Medical (Geylang),Tues,17:30,20:00,1050,1200,False,5:30pm - 8:00pm
-Geylang,Frontier Medical (Geylang),Wed,08:30,12:30,510,750,False,8:30am - 12:30pm
-Geylang,Frontier Medical (Geylang),Wed,13:30,16:30,810,990,False,1:30pm - 4:30pm
-Geylang,Frontier Medical (Geylang),Thurs,08:30,12:30,510,750,False,8:30am - 12:30pm
-Geylang,Frontier Medical (Geylang),Thurs,13:30,16:30,810,990,False,1:30pm - 4:30pm
-Geylang,Frontier Medical (Geylang),Fri,08:30,12:30,510,750,False,8:30am - 12:30pm
-Geylang,Frontier Medical (Geylang),Fri,13:30,16:30,810,990,False,1:30pm - 4:30pm
+Geylang,Frontier Medical (Geylang),Tues,08:30,12:30,510,750,False,8:30am - 12:30pm
+Geylang,Frontier Medical (Geylang),Tues,13:30,16:30,810,990,False,1:30pm - 4:30pm
 Geylang,Frontier Medical (Geylang),Sat,08:30,12:30,510,750,False,8:30am - 12:30pm
 Geylang,Healthway Medical (Aljunied),Mon,08:30,13:00,510,780,False,8:30am - 1:00pm
 Geylang,Healthway Medical (Aljunied),Mon,14:00,16:30,840,990,False,2:00pm - 4:30pm
@@ -2967,14 +3004,14 @@ Kallang,Low Medical 67 Clinic,Thurs,13:00,15:00,780,900,False,1:00pm - 3:00pm
 Kallang,Low Medical 67 Clinic,Fri,08:00,12:00,480,720,False,8:00am - 12:00pm
 Kallang,Low Medical 67 Clinic,Fri,13:00,15:00,780,900,False,1:00pm - 3:00pm
 Kallang,Low Medical 67 Clinic,Sat,08:00,11:30,480,690,False,8:00am - 11:30am
-Kallang,Medihealth 71 Clinic & Surgery,Mon,08:00,20:00,480,1200,False,8:00am - 8:00pm
-Kallang,Medihealth 71 Clinic & Surgery,Tues,08:00,20:00,480,1200,False,8:00am - 8:00pm
-Kallang,Medihealth 71 Clinic & Surgery,Wed,08:00,20:00,480,1200,False,8:00am - 8:00pm
-Kallang,Medihealth 71 Clinic & Surgery,Thurs,08:00,20:00,480,1200,False,8:00am - 8:00pm
-Kallang,Medihealth 71 Clinic & Surgery,Fri,08:00,20:00,480,1200,False,8:00am - 8:00pm
-Kallang,Medihealth 71 Clinic & Surgery,Sat,08:00,20:00,480,1200,False,8:00am - 8:00pm
-Kallang,Medihealth 71 Clinic & Surgery,Sun,08:00,20:00,480,1200,False,8:00am - 8:00pm
-Kallang,Medihealth 71 Clinic & Surgery,PH,08:00,20:00,480,1200,False,8:00am - 8:00pm
+Kallang,71 Medihealth Clinic & Surgery,Mon,08:00,20:00,480,1200,False,8:00am - 8:00pm
+Kallang,71 Medihealth Clinic & Surgery,Tues,08:00,20:00,480,1200,False,8:00am - 8:00pm
+Kallang,71 Medihealth Clinic & Surgery,Wed,08:00,20:00,480,1200,False,8:00am - 8:00pm
+Kallang,71 Medihealth Clinic & Surgery,Thurs,08:00,20:00,480,1200,False,8:00am - 8:00pm
+Kallang,71 Medihealth Clinic & Surgery,Fri,08:00,20:00,480,1200,False,8:00am - 8:00pm
+Kallang,71 Medihealth Clinic & Surgery,Sat,08:00,20:00,480,1200,False,8:00am - 8:00pm
+Kallang,71 Medihealth Clinic & Surgery,Sun,08:00,20:00,480,1200,False,8:00am - 8:00pm
+Kallang,71 Medihealth Clinic & Surgery,PH,08:00,20:00,480,1200,False,8:00am - 8:00pm
 Kallang,Bridgepoint 39 Health (Kallang),Mon,08:30,13:00,510,780,False,8:30am - 1:00pm
 Kallang,Bridgepoint 39 Health (Kallang),Mon,14:00,22:00,840,1320,False,2:00pm - 10:00pm
 Kallang,Bridgepoint 39 Health (Kallang),Tues,08:30,13:00,510,780,False,8:30am - 1:00pm
@@ -3000,16 +3037,6 @@ Kallang,T Medical Clinic 5 Kallang,Fri,08:30,12:30,510,750,False,8:30am - 12:30p
 Kallang,T Medical Clinic 5 Kallang,Fri,18:00,21:00,1080,1260,False,6:00pm - 9:00pm
 Kallang,T Medical Clinic 5 Kallang,Sat,09:00,12:00,540,720,False,9:00am - 12:00pm
 Kallang,T Medical Clinic 5 Kallang,Sun,17:00,21:00,1020,1260,False,5:00pm - 9:00pm
-Kent Ridge,Kent Ridge Clinic 1,Mon,09:00,13:00,540,780,False,9:00am - 1:00pm
-Kent Ridge,Kent Ridge Clinic 1,Mon,14:00,17:00,840,1020,False,2:00pm - 5:00pm
-Kent Ridge,Kent Ridge Clinic 1,Mon,18:00,21:00,1080,1260,False,6:00pm - 9:00pm
-Kent Ridge,Kent Ridge Clinic 1,Tues,09:00,13:00,540,780,False,9:00am - 1:00pm
-Kent Ridge,Kent Ridge Clinic 1,Tues,14:00,17:00,840,1020,False,2:00pm - 5:00pm
-Kent Ridge,Kent Ridge Clinic 1,Tues,18:00,21:00,1080,1260,False,6:00pm - 9:00pm
-Kent Ridge,Kent Ridge Clinic 1,Thurs,09:00,13:00,540,780,False,9:00am - 1:00pm
-Kent Ridge,Kent Ridge Clinic 1,Fri,09:00,13:00,540,780,False,9:00am - 1:00pm
-Kent Ridge,Kent Ridge Clinic 1,Fri,14:00,17:00,840,1020,False,2:00pm - 5:00pm
-Kent Ridge,Kent Ridge Clinic 1,Fri,18:00,21:00,1080,1260,False,6:00pm - 9:00pm
 Kent Ridge,Normanton 63 Medical Clinic (Normanton Park) Pte Ltd,Mon,09:00,14:00,540,840,False,9:00am - 2:00pm
 Kent Ridge,Normanton 63 Medical Clinic (Normanton Park) Pte Ltd,Mon,18:00,21:00,1080,1260,False,6:00pm - 9:00pm
 Kent Ridge,Normanton 63 Medical Clinic (Normanton Park) Pte Ltd,Tues,09:00,14:00,540,840,False,9:00am - 2:00pm
@@ -3093,26 +3120,14 @@ Little India,Little Haven Family Clinic,Mon,08:30,12:30,510,750,False,8:30am - 1
 Little India,Little Haven Family Clinic,Mon,13:30,17:30,810,1050,False,1:30pm - 5:30pm
 Little India,Shifa Clinic and Surgery (Little India),Mon,09:00,13:00,540,780,False,9:00am - 1:00pm
 Little India,Shifa Clinic and Surgery (Little India),Mon,14:00,21:00,840,1260,False,2:00pm - 9:00pm
-Little India,Shifa Clinic and Surgery (Little India),Mon,09:00,13:00,540,780,False,9:00am - 1:00pm
-Little India,Shifa Clinic and Surgery (Little India),Mon,14:00,19:00,840,1140,False,2:00pm - 7:00pm
 Little India,Shifa Clinic and Surgery (Little India),Tues,09:00,13:00,540,780,False,9:00am - 1:00pm
 Little India,Shifa Clinic and Surgery (Little India),Tues,14:00,21:00,840,1260,False,2:00pm - 9:00pm
-Little India,Shifa Clinic and Surgery (Little India),Tues,09:00,13:00,540,780,False,9:00am - 1:00pm
-Little India,Shifa Clinic and Surgery (Little India),Tues,14:00,19:00,840,1140,False,2:00pm - 7:00pm
 Little India,Shifa Clinic and Surgery (Little India),Wed,09:00,13:00,540,780,False,9:00am - 1:00pm
 Little India,Shifa Clinic and Surgery (Little India),Wed,14:00,21:00,840,1260,False,2:00pm - 9:00pm
-Little India,Shifa Clinic and Surgery (Little India),Wed,09:00,13:00,540,780,False,9:00am - 1:00pm
-Little India,Shifa Clinic and Surgery (Little India),Wed,14:00,19:00,840,1140,False,2:00pm - 7:00pm
 Little India,Shifa Clinic and Surgery (Little India),Thurs,09:00,13:00,540,780,False,9:00am - 1:00pm
 Little India,Shifa Clinic and Surgery (Little India),Thurs,14:00,21:00,840,1260,False,2:00pm - 9:00pm
-Little India,Shifa Clinic and Surgery (Little India),Thurs,09:00,13:00,540,780,False,9:00am - 1:00pm
-Little India,Shifa Clinic and Surgery (Little India),Thurs,14:00,19:00,840,1140,False,2:00pm - 7:00pm
 Little India,Shifa Clinic and Surgery (Little India),Fri,09:00,13:00,540,780,False,9:00am - 1:00pm
 Little India,Shifa Clinic and Surgery (Little India),Fri,14:00,21:00,840,1260,False,2:00pm - 9:00pm
-Little India,Shifa Clinic and Surgery (Little India),Fri,09:00,13:00,540,780,False,9:00am - 1:00pm
-Little India,Shifa Clinic and Surgery (Little India),Fri,14:00,19:00,840,1140,False,2:00pm - 7:00pm
-Little India,Shifa Clinic and Surgery (Little India),PH,09:00,13:00,540,780,False,9:00am - 1:00pm
-Little India,Shifa Clinic and Surgery (Little India),PH,14:00,19:00,840,1140,False,2:00pm - 7:00pm
 Little India,Stella Maris Family Clinic & Surgery,Mon,08:00,13:00,480,780,False,8:00am - 1:00pm
 Little India,Stella Maris Family Clinic & Surgery,Tues,08:00,13:00,480,780,False,8:00am - 1:00pm
 Little India,Stella Maris Family Clinic & Surgery,Wed,08:00,13:00,480,780,False,8:00am - 1:00pm
@@ -3153,32 +3168,32 @@ Macpherson,Bethesda Medical @MacPherson,Thurs,14:00,17:30,840,1050,False,2:00pm 
 Macpherson,Bethesda Medical @MacPherson,Fri,08:30,13:00,510,780,False,8:30am - 1:00pm
 Macpherson,Bethesda Medical @MacPherson,Fri,14:00,17:30,840,1050,False,2:00pm - 5:30pm
 Macpherson,Bethesda Medical @MacPherson,Sat,08:30,12:30,510,750,False,8:30am - 12:30pm
-Macpherson,Care & Cure Medical Clinic and Surgery,Mon,08:30,15:30,510,930,False,8:30am - 3:30pm
-Macpherson,Care & Cure Medical Clinic and Surgery,Mon,16:30,21:00,990,1260,False,4:30pm - 9:00pm
-Macpherson,Care & Cure Medical Clinic and Surgery,Mon,17:00,21:00,1020,1260,False,5:00pm - 9:00pm
-Macpherson,Care & Cure Medical Clinic and Surgery,Tues,08:30,15:30,510,930,False,8:30am - 3:30pm
-Macpherson,Care & Cure Medical Clinic and Surgery,Tues,16:30,21:00,990,1260,False,4:30pm - 9:00pm
-Macpherson,Care & Cure Medical Clinic and Surgery,Tues,17:00,21:00,1020,1260,False,5:00pm - 9:00pm
-Macpherson,Care & Cure Medical Clinic and Surgery,Wed,08:30,15:30,510,930,False,8:30am - 3:30pm
-Macpherson,Care & Cure Medical Clinic and Surgery,Wed,16:30,21:00,990,1260,False,4:30pm - 9:00pm
-Macpherson,Care & Cure Medical Clinic and Surgery,Wed,17:00,21:00,1020,1260,False,5:00pm - 9:00pm
-Macpherson,Care & Cure Medical Clinic and Surgery,Thurs,08:30,15:30,510,930,False,8:30am - 3:30pm
-Macpherson,Care & Cure Medical Clinic and Surgery,Thurs,16:30,21:00,990,1260,False,4:30pm - 9:00pm
-Macpherson,Care & Cure Medical Clinic and Surgery,Thurs,17:00,21:00,1020,1260,False,5:00pm - 9:00pm
-Macpherson,Care & Cure Medical Clinic and Surgery,Fri,08:30,15:30,510,930,False,8:30am - 3:30pm
-Macpherson,Care & Cure Medical Clinic and Surgery,Fri,16:30,21:00,990,1260,False,4:30pm - 9:00pm
-Macpherson,Care & Cure Medical Clinic and Surgery,Fri,17:00,21:00,1020,1260,False,5:00pm - 9:00pm
-Macpherson,Care For You Medical Clinic,Mon,08:00,13:00,480,780,False,8:00am - 1:00pm
-Macpherson,Care For You Medical Clinic,Mon,14:00,17:00,840,1020,False,2:00pm - 5:00pm
-Macpherson,Care For You Medical Clinic,Tues,08:00,13:00,480,780,False,8:00am - 1:00pm
-Macpherson,Care For You Medical Clinic,Tues,14:00,17:00,840,1020,False,2:00pm - 5:00pm
-Macpherson,Care For You Medical Clinic,Wed,08:00,13:00,480,780,False,8:00am - 1:00pm
-Macpherson,Care For You Medical Clinic,Wed,14:00,17:00,840,1020,False,2:00pm - 5:00pm
-Macpherson,Care For You Medical Clinic,Thurs,08:00,13:00,480,780,False,8:00am - 1:00pm
-Macpherson,Care For You Medical Clinic,Thurs,14:00,17:00,840,1020,False,2:00pm - 5:00pm
-Macpherson,Care For You Medical Clinic,Fri,08:00,13:00,480,780,False,8:00am - 1:00pm
-Macpherson,Care For You Medical Clinic,Fri,14:00,17:00,840,1020,False,2:00pm - 5:00pm
-Macpherson,Care For You Medical Clinic,Sat,08:00,12:00,480,720,False,8:00am - 12:00pm
+Macpherson,Care & Cure Medical Clinic and Surgery Care For You Medical Clinic,Mon,08:30,15:30,510,930,False,8:30am - 3:30pm
+Macpherson,Care & Cure Medical Clinic and Surgery Care For You Medical Clinic,Mon,16:30,21:00,990,1260,False,4:30pm - 9:00pm
+Macpherson,Care & Cure Medical Clinic and Surgery Care For You Medical Clinic,Mon,17:00,21:00,1020,1260,False,5:00pm - 9:00pm
+Macpherson,Care & Cure Medical Clinic and Surgery Care For You Medical Clinic,Mon,08:00,13:00,480,780,False,8:00am - 1:00pm
+Macpherson,Care & Cure Medical Clinic and Surgery Care For You Medical Clinic,Mon,14:00,17:00,840,1020,False,2:00pm - 5:00pm
+Macpherson,Care & Cure Medical Clinic and Surgery Care For You Medical Clinic,Tues,08:30,15:30,510,930,False,8:30am - 3:30pm
+Macpherson,Care & Cure Medical Clinic and Surgery Care For You Medical Clinic,Tues,16:30,21:00,990,1260,False,4:30pm - 9:00pm
+Macpherson,Care & Cure Medical Clinic and Surgery Care For You Medical Clinic,Tues,17:00,21:00,1020,1260,False,5:00pm - 9:00pm
+Macpherson,Care & Cure Medical Clinic and Surgery Care For You Medical Clinic,Tues,08:00,13:00,480,780,False,8:00am - 1:00pm
+Macpherson,Care & Cure Medical Clinic and Surgery Care For You Medical Clinic,Tues,14:00,17:00,840,1020,False,2:00pm - 5:00pm
+Macpherson,Care & Cure Medical Clinic and Surgery Care For You Medical Clinic,Wed,08:30,15:30,510,930,False,8:30am - 3:30pm
+Macpherson,Care & Cure Medical Clinic and Surgery Care For You Medical Clinic,Wed,16:30,21:00,990,1260,False,4:30pm - 9:00pm
+Macpherson,Care & Cure Medical Clinic and Surgery Care For You Medical Clinic,Wed,17:00,21:00,1020,1260,False,5:00pm - 9:00pm
+Macpherson,Care & Cure Medical Clinic and Surgery Care For You Medical Clinic,Wed,08:00,13:00,480,780,False,8:00am - 1:00pm
+Macpherson,Care & Cure Medical Clinic and Surgery Care For You Medical Clinic,Wed,14:00,17:00,840,1020,False,2:00pm - 5:00pm
+Macpherson,Care & Cure Medical Clinic and Surgery Care For You Medical Clinic,Thurs,08:30,15:30,510,930,False,8:30am - 3:30pm
+Macpherson,Care & Cure Medical Clinic and Surgery Care For You Medical Clinic,Thurs,16:30,21:00,990,1260,False,4:30pm - 9:00pm
+Macpherson,Care & Cure Medical Clinic and Surgery Care For You Medical Clinic,Thurs,17:00,21:00,1020,1260,False,5:00pm - 9:00pm
+Macpherson,Care & Cure Medical Clinic and Surgery Care For You Medical Clinic,Thurs,08:00,13:00,480,780,False,8:00am - 1:00pm
+Macpherson,Care & Cure Medical Clinic and Surgery Care For You Medical Clinic,Thurs,14:00,17:00,840,1020,False,2:00pm - 5:00pm
+Macpherson,Care & Cure Medical Clinic and Surgery Care For You Medical Clinic,Fri,08:30,15:30,510,930,False,8:30am - 3:30pm
+Macpherson,Care & Cure Medical Clinic and Surgery Care For You Medical Clinic,Fri,16:30,21:00,990,1260,False,4:30pm - 9:00pm
+Macpherson,Care & Cure Medical Clinic and Surgery Care For You Medical Clinic,Fri,17:00,21:00,1020,1260,False,5:00pm - 9:00pm
+Macpherson,Care & Cure Medical Clinic and Surgery Care For You Medical Clinic,Fri,08:00,13:00,480,780,False,8:00am - 1:00pm
+Macpherson,Care & Cure Medical Clinic and Surgery Care For You Medical Clinic,Fri,14:00,17:00,840,1020,False,2:00pm - 5:00pm
+Macpherson,Care & Cure Medical Clinic and Surgery Care For You Medical Clinic,Sat,08:00,12:00,480,720,False,8:00am - 12:00pm
 Macpherson,FairCare Family Clinic (Macpherson),Mon,08:30,21:00,510,1260,False,8:30am - 9:00pm
 Macpherson,FairCare Family Clinic (Macpherson),Tues,08:30,21:00,510,1260,False,8:30am - 9:00pm
 Macpherson,FairCare Family Clinic (Macpherson),Wed,08:30,21:00,510,1260,False,8:30am - 9:00pm
@@ -3523,36 +3538,36 @@ Pasir Ris,Caring Medical Clinic,Fri,18:00,21:00,1080,1260,False,6:00pm - 9:00pm
 Pasir Ris,Caring Medical Clinic,Sat,08:30,12:30,510,750,False,8:30am - 12:30pm
 Pasir Ris,Caring Medical Clinic,Sun,08:30,14:00,510,840,False,8:30am - 2:00pm
 Pasir Ris,Caring Medical Clinic,Sun,18:00,21:00,1080,1260,False,6:00pm - 9:00pm
-Pasir Ris,Clinic10 7 Fullerton Health Hub @ Pasir Ris,Mon,08:30,16:15,510,975,False,8:30am - 4:15pm
-Pasir Ris,Clinic10 7 Fullerton Health Hub @ Pasir Ris,Mon,08:30,12:30,510,750,False,8:30am - 12:30pm
-Pasir Ris,Clinic10 7 Fullerton Health Hub @ Pasir Ris,Mon,13:30,17:30,810,1050,False,1:30pm - 5:30pm
-Pasir Ris,Clinic10 7 Fullerton Health Hub @ Pasir Ris,Mon,18:30,20:30,1110,1230,False,6:30pm - 8:30pm
-Pasir Ris,Clinic10 7 Fullerton Health Hub @ Pasir Ris,Tues,08:30,16:15,510,975,False,8:30am - 4:15pm
-Pasir Ris,Clinic10 7 Fullerton Health Hub @ Pasir Ris,Tues,08:30,12:30,510,750,False,8:30am - 12:30pm
-Pasir Ris,Clinic10 7 Fullerton Health Hub @ Pasir Ris,Tues,13:30,17:30,810,1050,False,1:30pm - 5:30pm
-Pasir Ris,Clinic10 7 Fullerton Health Hub @ Pasir Ris,Tues,18:30,20:30,1110,1230,False,6:30pm - 8:30pm
-Pasir Ris,Clinic10 7 Fullerton Health Hub @ Pasir Ris,Wed,08:30,16:15,510,975,False,8:30am - 4:15pm
-Pasir Ris,Clinic10 7 Fullerton Health Hub @ Pasir Ris,Wed,08:30,12:30,510,750,False,8:30am - 12:30pm
-Pasir Ris,Clinic10 7 Fullerton Health Hub @ Pasir Ris,Wed,13:30,17:30,810,1050,False,1:30pm - 5:30pm
-Pasir Ris,Clinic10 7 Fullerton Health Hub @ Pasir Ris,Wed,18:30,20:30,1110,1230,False,6:30pm - 8:30pm
-Pasir Ris,Clinic10 7 Fullerton Health Hub @ Pasir Ris,Thurs,08:30,16:15,510,975,False,8:30am - 4:15pm
-Pasir Ris,Clinic10 7 Fullerton Health Hub @ Pasir Ris,Thurs,08:30,12:30,510,750,False,8:30am - 12:30pm
-Pasir Ris,Clinic10 7 Fullerton Health Hub @ Pasir Ris,Thurs,13:30,17:30,810,1050,False,1:30pm - 5:30pm
-Pasir Ris,Clinic10 7 Fullerton Health Hub @ Pasir Ris,Thurs,18:30,20:30,1110,1230,False,6:30pm - 8:30pm
-Pasir Ris,Clinic10 7 Fullerton Health Hub @ Pasir Ris,Fri,08:30,16:15,510,975,False,8:30am - 4:15pm
-Pasir Ris,Clinic10 7 Fullerton Health Hub @ Pasir Ris,Fri,08:30,12:30,510,750,False,8:30am - 12:30pm
-Pasir Ris,Clinic10 7 Fullerton Health Hub @ Pasir Ris,Fri,13:30,17:30,810,1050,False,1:30pm - 5:30pm
-Pasir Ris,Clinic10 7 Fullerton Health Hub @ Pasir Ris,Fri,18:30,20:30,1110,1230,False,6:30pm - 8:30pm
-Pasir Ris,Clinic10 7 Fullerton Health Hub @ Pasir Ris,Sat,08:30,12:30,510,750,False,8:30am - 12:30pm
-Pasir Ris,Clinic10 7 Fullerton Health Hub @ Pasir Ris,Sat,13:30,17:30,810,1050,False,1:30pm - 5:30pm
-Pasir Ris,Clinic10 7 Fullerton Health Hub @ Pasir Ris,Sat,18:30,20:30,1110,1230,False,6:30pm - 8:30pm
-Pasir Ris,Clinic10 7 Fullerton Health Hub @ Pasir Ris,Sun,09:00,12:00,540,720,False,9:00am - 12:00pm
-Pasir Ris,Clinic10 7 Fullerton Health Hub @ Pasir Ris,Sun,08:30,12:30,510,750,False,8:30am - 12:30pm
-Pasir Ris,Clinic10 7 Fullerton Health Hub @ Pasir Ris,Sun,13:30,17:30,810,1050,False,1:30pm - 5:30pm
-Pasir Ris,Clinic10 7 Fullerton Health Hub @ Pasir Ris,Sun,18:30,20:30,1110,1230,False,6:30pm - 8:30pm
-Pasir Ris,Clinic10 7 Fullerton Health Hub @ Pasir Ris,PH,08:30,12:30,510,750,False,8:30am - 12:30pm
-Pasir Ris,Clinic10 7 Fullerton Health Hub @ Pasir Ris,PH,13:30,17:30,810,1050,False,1:30pm - 5:30pm
-Pasir Ris,Clinic10 7 Fullerton Health Hub @ Pasir Ris,PH,18:30,20:30,1110,1230,False,6:30pm - 8:30pm
+Pasir Ris,Clinic10,Mon,08:30,16:15,510,975,False,8:30am - 4:15pm
+Pasir Ris,Clinic10,Tues,08:30,16:15,510,975,False,8:30am - 4:15pm
+Pasir Ris,Clinic10,Wed,08:30,16:15,510,975,False,8:30am - 4:15pm
+Pasir Ris,Clinic10,Thurs,08:30,16:15,510,975,False,8:30am - 4:15pm
+Pasir Ris,Clinic10,Fri,08:30,16:15,510,975,False,8:30am - 4:15pm
+Pasir Ris,Clinic10,Sun,09:00,12:00,540,720,False,9:00am - 12:00pm
+Pasir Ris,Fullerton Health 7 Hub @ Pasir Ris,Mon,08:30,12:30,510,750,False,8:30am - 12:30pm
+Pasir Ris,Fullerton Health 7 Hub @ Pasir Ris,Mon,13:30,17:30,810,1050,False,1:30pm - 5:30pm
+Pasir Ris,Fullerton Health 7 Hub @ Pasir Ris,Mon,18:30,20:30,1110,1230,False,6:30pm - 8:30pm
+Pasir Ris,Fullerton Health 7 Hub @ Pasir Ris,Tues,08:30,12:30,510,750,False,8:30am - 12:30pm
+Pasir Ris,Fullerton Health 7 Hub @ Pasir Ris,Tues,13:30,17:30,810,1050,False,1:30pm - 5:30pm
+Pasir Ris,Fullerton Health 7 Hub @ Pasir Ris,Tues,18:30,20:30,1110,1230,False,6:30pm - 8:30pm
+Pasir Ris,Fullerton Health 7 Hub @ Pasir Ris,Wed,08:30,12:30,510,750,False,8:30am - 12:30pm
+Pasir Ris,Fullerton Health 7 Hub @ Pasir Ris,Wed,13:30,17:30,810,1050,False,1:30pm - 5:30pm
+Pasir Ris,Fullerton Health 7 Hub @ Pasir Ris,Wed,18:30,20:30,1110,1230,False,6:30pm - 8:30pm
+Pasir Ris,Fullerton Health 7 Hub @ Pasir Ris,Thurs,08:30,12:30,510,750,False,8:30am - 12:30pm
+Pasir Ris,Fullerton Health 7 Hub @ Pasir Ris,Thurs,13:30,17:30,810,1050,False,1:30pm - 5:30pm
+Pasir Ris,Fullerton Health 7 Hub @ Pasir Ris,Thurs,18:30,20:30,1110,1230,False,6:30pm - 8:30pm
+Pasir Ris,Fullerton Health 7 Hub @ Pasir Ris,Fri,08:30,12:30,510,750,False,8:30am - 12:30pm
+Pasir Ris,Fullerton Health 7 Hub @ Pasir Ris,Fri,13:30,17:30,810,1050,False,1:30pm - 5:30pm
+Pasir Ris,Fullerton Health 7 Hub @ Pasir Ris,Fri,18:30,20:30,1110,1230,False,6:30pm - 8:30pm
+Pasir Ris,Fullerton Health 7 Hub @ Pasir Ris,Sat,08:30,12:30,510,750,False,8:30am - 12:30pm
+Pasir Ris,Fullerton Health 7 Hub @ Pasir Ris,Sat,13:30,17:30,810,1050,False,1:30pm - 5:30pm
+Pasir Ris,Fullerton Health 7 Hub @ Pasir Ris,Sat,18:30,20:30,1110,1230,False,6:30pm - 8:30pm
+Pasir Ris,Fullerton Health 7 Hub @ Pasir Ris,Sun,08:30,12:30,510,750,False,8:30am - 12:30pm
+Pasir Ris,Fullerton Health 7 Hub @ Pasir Ris,Sun,13:30,17:30,810,1050,False,1:30pm - 5:30pm
+Pasir Ris,Fullerton Health 7 Hub @ Pasir Ris,Sun,18:30,20:30,1110,1230,False,6:30pm - 8:30pm
+Pasir Ris,Fullerton Health 7 Hub @ Pasir Ris,PH,08:30,12:30,510,750,False,8:30am - 12:30pm
+Pasir Ris,Fullerton Health 7 Hub @ Pasir Ris,PH,13:30,17:30,810,1050,False,1:30pm - 5:30pm
+Pasir Ris,Fullerton Health 7 Hub @ Pasir Ris,PH,18:30,20:30,1110,1230,False,6:30pm - 8:30pm
 Pasir Ris,Hamid Family Clinic & Surgery,Mon,09:00,12:00,540,720,False,9:00am - 12:00pm
 Pasir Ris,Hamid Family Clinic & Surgery,Mon,13:30,15:30,810,930,False,1:30pm - 3:30pm
 Pasir Ris,Hamid Family Clinic & Surgery,Mon,19:00,21:00,1140,1260,False,7:00pm - 9:00pm
@@ -4406,20 +4421,16 @@ Sengkang,Our Fernvale Family Clinic,Fri,17:30,21:00,1050,1260,False,5:30pm - 9:0
 Sengkang,Our Fernvale Family Clinic,Sat,15:00,18:00,900,1080,False,3:00pm - 6:00pm
 Sengkang,Our Fernvale Family Clinic,Sun,08:00,13:00,480,780,False,8:00am - 1:00pm
 Sengkang,Our Fernvale Family Clinic,Sun,17:30,21:00,1050,1260,False,5:30pm - 9:00pm
-Sengkang,Pinnacle Family,Mon,08:00,13:00,480,780,False,8:00am - 1:00pm
-Sengkang,Clinic (Sengkang),Tues,08:00,13:00,480,780,False,8:00am - 1:00pm
-Sengkang,Clinic (Sengkang),Tues,14:00,16:30,840,990,False,2:00pm - 4:30pm
-Sengkang,Clinic (Sengkang),Tues,18:00,21:00,1080,1260,False,6:00pm - 9:00pm
-Sengkang,Clinic (Sengkang),Wed,08:00,13:00,480,780,False,8:00am - 1:00pm
-Sengkang,Clinic (Sengkang),Wed,14:00,16:30,840,990,False,2:00pm - 4:30pm
-Sengkang,Clinic (Sengkang),Wed,18:00,21:00,1080,1260,False,6:00pm - 9:00pm
-Sengkang,Clinic (Sengkang),Thurs,08:00,13:00,480,780,False,8:00am - 1:00pm
-Sengkang,Clinic (Sengkang),Thurs,14:00,16:30,840,990,False,2:00pm - 4:30pm
-Sengkang,Clinic (Sengkang),Thurs,18:00,21:00,1080,1260,False,6:00pm - 9:00pm
-Sengkang,Clinic (Sengkang),Fri,08:00,13:00,480,780,False,8:00am - 1:00pm
-Sengkang,Clinic (Sengkang),Fri,14:00,16:30,840,990,False,2:00pm - 4:30pm
-Sengkang,Clinic (Sengkang),Sat,09:00,13:00,540,780,False,9:00am - 1:00pm
-Sengkang,Clinic (Sengkang),Sun,09:00,13:00,540,780,False,9:00am - 1:00pm
+Sengkang,Pinnacle Family Clinic (Sengkang),Mon,08:00,13:00,480,780,False,8:00am - 1:00pm
+Sengkang,Pinnacle Family Clinic (Sengkang),Mon,14:00,17:00,840,1020,False,2:00pm - 5:00pm
+Sengkang,Pinnacle Family Clinic (Sengkang),Mon,18:00,21:00,1080,1260,False,6:00pm - 9:00pm
+Sengkang,Pinnacle Family Clinic (Sengkang),Mon,08:00,13:00,480,780,False,8:00am - 1:00pm
+Sengkang,Pinnacle Family Clinic (Sengkang),Mon,14:00,16:30,840,990,False,2:00pm - 4:30pm
+Sengkang,Pinnacle Family Clinic (Sengkang),Mon,18:00,21:00,1080,1260,False,6:00pm - 9:00pm
+Sengkang,Pinnacle Family Clinic (Sengkang),Fri,08:00,13:00,480,780,False,8:00am - 1:00pm
+Sengkang,Pinnacle Family Clinic (Sengkang),Fri,14:00,16:30,840,990,False,2:00pm - 4:30pm
+Sengkang,Pinnacle Family Clinic (Sengkang),Sat,09:00,13:00,540,780,False,9:00am - 1:00pm
+Sengkang,Pinnacle Family Clinic (Sengkang),Sun,09:00,13:00,540,780,False,9:00am - 1:00pm
 Sengkang,ProHealth Medical Group @ Buangkok,Mon,08:00,22:00,480,1320,False,8:00am - 10:00pm
 Sengkang,ProHealth Medical Group @ Buangkok,Tues,08:00,22:00,480,1320,False,8:00am - 10:00pm
 Sengkang,ProHealth Medical Group @ Buangkok,Wed,08:00,22:00,480,1320,False,8:00am - 10:00pm
@@ -4834,11 +4845,17 @@ Tanjong Pagar,AscendCare Medical Clinic,Thurs,09:00,12:30,540,750,False,9:00am -
 Tanjong Pagar,AscendCare Medical Clinic,Thurs,13:30,17:00,810,1020,False,1:30pm - 5:00pm
 Tanjong Pagar,AscendCare Medical Clinic,Fri,09:00,12:30,540,750,False,9:00am - 12:30pm
 Tanjong Pagar,AscendCare Medical Clinic,Fri,13:30,17:00,810,1020,False,1:30pm - 5:00pm
-Tanjong Pagar,Beacon Medical,Mon,08:30,12:00,510,720,False,8:30am - 12:00pm
-Tanjong Pagar,Beacon Medical,Tues,08:30,12:00,510,720,False,8:30am - 12:00pm
-Tanjong Pagar,Beacon Medical,Wed,08:30,12:00,510,720,False,8:30am - 12:00pm
-Tanjong Pagar,Beacon Medical,Thurs,08:30,12:00,510,720,False,8:30am - 12:00pm
-Tanjong Pagar,Beacon Medical,Fri,08:30,12:00,510,720,False,8:30am - 12:00pm
+Tanjong Pagar,Beacon Medical Clinic Tanjong Pagar,Mon,08:30,12:00,510,720,False,8:30am - 12:00pm
+Tanjong Pagar,Beacon Medical Clinic Tanjong Pagar,Mon,13:00,17:00,780,1020,False,1:00pm - 5:00pm
+Tanjong Pagar,Beacon Medical Clinic Tanjong Pagar,Tues,08:30,12:00,510,720,False,8:30am - 12:00pm
+Tanjong Pagar,Beacon Medical Clinic Tanjong Pagar,Tues,13:00,17:00,780,1020,False,1:00pm - 5:00pm
+Tanjong Pagar,Beacon Medical Clinic Tanjong Pagar,Wed,08:30,12:00,510,720,False,8:30am - 12:00pm
+Tanjong Pagar,Beacon Medical Clinic Tanjong Pagar,Wed,13:00,17:00,780,1020,False,1:00pm - 5:00pm
+Tanjong Pagar,Beacon Medical Clinic Tanjong Pagar,Thurs,08:30,12:00,510,720,False,8:30am - 12:00pm
+Tanjong Pagar,Beacon Medical Clinic Tanjong Pagar,Thurs,13:00,17:00,780,1020,False,1:00pm - 5:00pm
+Tanjong Pagar,Beacon Medical Clinic Tanjong Pagar,Fri,08:30,12:00,510,720,False,8:30am - 12:00pm
+Tanjong Pagar,Beacon Medical Clinic Tanjong Pagar,Fri,13:00,17:00,780,1020,False,1:00pm - 5:00pm
+Tanjong Pagar,Beacon Medical Clinic Tanjong Pagar,Sat,08:30,13:00,510,780,False,8:30am - 1:00pm
 Tanjong Pagar,Bridgepoint Health,Mon,08:00,13:30,480,810,False,8:00am - 1:30pm
 Tanjong Pagar,Bridgepoint Health,Wed,08:00,13:30,480,810,False,8:00am - 1:30pm
 Tanjong Pagar,(Everton Park Clinic),Tues,08:00,13:30,480,810,False,8:00am - 1:30pm
@@ -5368,10 +5385,11 @@ Toa Payoh,Joyce & 178 Partners Family Clinic,Fri,08:30,13:00,510,780,False,8:30a
 Toa Payoh,Joyce & 178 Partners Family Clinic,Sat,14:00,16:00,840,960,False,2:00pm - 4:00pm
 Toa Payoh,Finest Health 19 Medical Centre,Mon,08:30,12:30,510,750,False,8:30am - 12:30pm
 Toa Payoh,Finest Health 19 Medical Centre,Mon,19:00,22:00,1140,1320,False,7:00pm - 10:00pm
-Toa Payoh,Finest Health 19 Medical Centre,Mon,08:30,12:30,510,750,False,8:30am - 12:30pm
+Toa Payoh,Finest Health 19 Medical Centre,Tues,08:30,12:30,510,750,False,8:30am - 12:30pm
 Toa Payoh,Finest Health 19 Medical Centre,Wed,08:30,12:30,510,750,False,8:30am - 12:30pm
 Toa Payoh,Finest Health 19 Medical Centre,Wed,19:00,22:00,1140,1320,False,7:00pm - 10:00pm
-Toa Payoh,Finest Health 19 Medical Centre,Wed,08:30,12:30,510,750,False,8:30am - 12:30pm
+Toa Payoh,Finest Health 19 Medical Centre,Thurs,08:30,12:30,510,750,False,8:30am - 12:30pm
+Toa Payoh,Finest Health 19 Medical Centre,Fri,08:30,12:30,510,750,False,8:30am - 12:30pm
 Toa Payoh,Healthcare United 70 Toa,Mon,08:00,13:00,480,780,False,8:00am - 1:00pm
 Toa Payoh,Healthcare United 70 Toa,Mon,14:00,17:00,840,1020,False,2:00pm - 5:00pm
 Toa Payoh,Healthcare United 70 Toa,Tues,08:00,13:00,480,780,False,8:00am - 1:00pm
@@ -5458,17 +5476,17 @@ Toa Payoh,Woodleigh Family Clinic,Fri,17:30,21:00,1050,1260,False,5:30pm - 9:00p
 Toa Payoh,Woodleigh Family Clinic,Sat,08:30,12:30,510,750,False,8:30am - 12:30pm
 Toa Payoh,Woodleigh Family Clinic,Sun,08:30,12:30,510,750,False,8:30am - 12:30pm
 Toa Payoh,Woodleigh Family Clinic,Sun,17:30,21:00,1050,1260,False,5:30pm - 9:00pm
-Toa Payoh,Bidadari Clinic,Mon,08:30,12:30,510,750,False,8:30am - 12:30pm
-Toa Payoh,Bidadari Clinic,Mon,13:00,17:00,780,1020,False,1:00pm - 5:00pm
-Toa Payoh,Bidadari Clinic,Tues,08:30,12:30,510,750,False,8:30am - 12:30pm
-Toa Payoh,Bidadari Clinic,Tues,13:00,17:00,780,1020,False,1:00pm - 5:00pm
-Toa Payoh,Bidadari Clinic,Wed,08:30,12:30,510,750,False,8:30am - 12:30pm
-Toa Payoh,Bidadari Clinic,Wed,13:00,17:00,780,1020,False,1:00pm - 5:00pm
-Toa Payoh,Bidadari Clinic,Thurs,08:30,12:30,510,750,False,8:30am - 12:30pm
-Toa Payoh,Bidadari Clinic,Thurs,13:00,17:00,780,1020,False,1:00pm - 5:00pm
-Toa Payoh,Bidadari Clinic,Fri,08:30,12:30,510,750,False,8:30am - 12:30pm
-Toa Payoh,Bidadari Clinic,Fri,13:00,17:00,780,1020,False,1:00pm - 5:00pm
-Toa Payoh,Bidadari Clinic,Sat,08:30,12:30,510,750,False,8:30am - 12:30pm
+Toa Payoh,Bidadari Clinic 178 Unihealth 24 Hours Clinic (Toa Payoh),Mon,08:30,12:30,510,750,False,8:30am - 12:30pm
+Toa Payoh,Bidadari Clinic 178 Unihealth 24 Hours Clinic (Toa Payoh),Mon,13:00,17:00,780,1020,False,1:00pm - 5:00pm
+Toa Payoh,Bidadari Clinic 178 Unihealth 24 Hours Clinic (Toa Payoh),Tues,08:30,12:30,510,750,False,8:30am - 12:30pm
+Toa Payoh,Bidadari Clinic 178 Unihealth 24 Hours Clinic (Toa Payoh),Tues,13:00,17:00,780,1020,False,1:00pm - 5:00pm
+Toa Payoh,Bidadari Clinic 178 Unihealth 24 Hours Clinic (Toa Payoh),Wed,08:30,12:30,510,750,False,8:30am - 12:30pm
+Toa Payoh,Bidadari Clinic 178 Unihealth 24 Hours Clinic (Toa Payoh),Wed,13:00,17:00,780,1020,False,1:00pm - 5:00pm
+Toa Payoh,Bidadari Clinic 178 Unihealth 24 Hours Clinic (Toa Payoh),Thurs,08:30,12:30,510,750,False,8:30am - 12:30pm
+Toa Payoh,Bidadari Clinic 178 Unihealth 24 Hours Clinic (Toa Payoh),Thurs,13:00,17:00,780,1020,False,1:00pm - 5:00pm
+Toa Payoh,Bidadari Clinic 178 Unihealth 24 Hours Clinic (Toa Payoh),Fri,08:30,12:30,510,750,False,8:30am - 12:30pm
+Toa Payoh,Bidadari Clinic 178 Unihealth 24 Hours Clinic (Toa Payoh),Fri,13:00,17:00,780,1020,False,1:00pm - 5:00pm
+Toa Payoh,Bidadari Clinic 178 Unihealth 24 Hours Clinic (Toa Payoh),Sat,08:30,12:30,510,750,False,8:30am - 12:30pm
 Toa Payoh,Union Medical 148 Clinic & Surgery (Toa Payoh),Mon,08:30,14:00,510,840,False,8:30am - 2:00pm
 Toa Payoh,Union Medical 148 Clinic & Surgery (Toa Payoh),Mon,18:00,21:00,1080,1260,False,6:00pm - 9:00pm
 Toa Payoh,Union Medical 148 Clinic & Surgery (Toa Payoh),Tues,08:30,14:00,510,840,False,8:30am - 2:00pm
@@ -6163,15 +6181,15 @@ Yishun,Uniq Medical 925 Clinic (Yishun),Fri,09:00,13:00,540,780,False,9:00am - 1
 Yishun,Uniq Medical 925 Clinic (Yishun),Fri,18:00,21:00,1080,1260,False,6:00pm - 9:00pm
 Yishun,Uniq Medical 925 Clinic (Yishun),Sat,09:00,13:00,540,780,False,9:00am - 1:00pm
 Yishun,Uniq Medical 925 Clinic (Yishun),PH,09:00,13:00,540,780,False,9:00am - 1:00pm
-Yishun,Medical Clinic 618 (Yishun),Mon,08:00,13:00,480,780,False,8:00am - 1:00pm
-Yishun,Medical Clinic 618 (Yishun),Mon,18:00,21:00,1080,1260,False,6:00pm - 9:00pm
-Yishun,Medical Clinic 618 (Yishun),Tues,08:00,13:00,480,780,False,8:00am - 1:00pm
-Yishun,Medical Clinic 618 (Yishun),Tues,18:00,21:00,1080,1260,False,6:00pm - 9:00pm
-Yishun,Medical Clinic 618 (Yishun),Wed,08:00,13:00,480,780,False,8:00am - 1:00pm
-Yishun,Medical Clinic 618 (Yishun),Wed,18:00,21:00,1080,1260,False,6:00pm - 9:00pm
-Yishun,Medical Clinic 618 (Yishun),Thurs,08:00,13:00,480,780,False,8:00am - 1:00pm
-Yishun,Medical Clinic 618 (Yishun),Thurs,18:00,21:00,1080,1260,False,6:00pm - 9:00pm
-Yishun,Medical Clinic 618 (Yishun),Fri,08:00,13:00,480,780,False,8:00am - 1:00pm
-Yishun,Medical Clinic 618 (Yishun),Sat,08:00,13:00,480,780,False,8:00am - 1:00pm
-Yishun,Medical Clinic 618 (Yishun),Sun,09:00,12:00,540,720,False,9:00am - 12:00pm
-Yishun,Medical Clinic 618 (Yishun),PH,09:00,12:00,540,720,False,9:00am - 12:00pm
+Yishun,618 Medical Clinic (Yishun),Mon,08:00,13:00,480,780,False,8:00am - 1:00pm
+Yishun,618 Medical Clinic (Yishun),Mon,18:00,21:00,1080,1260,False,6:00pm - 9:00pm
+Yishun,618 Medical Clinic (Yishun),Tues,08:00,13:00,480,780,False,8:00am - 1:00pm
+Yishun,618 Medical Clinic (Yishun),Tues,18:00,21:00,1080,1260,False,6:00pm - 9:00pm
+Yishun,618 Medical Clinic (Yishun),Wed,08:00,13:00,480,780,False,8:00am - 1:00pm
+Yishun,618 Medical Clinic (Yishun),Wed,18:00,21:00,1080,1260,False,6:00pm - 9:00pm
+Yishun,618 Medical Clinic (Yishun),Thurs,08:00,13:00,480,780,False,8:00am - 1:00pm
+Yishun,618 Medical Clinic (Yishun),Thurs,18:00,21:00,1080,1260,False,6:00pm - 9:00pm
+Yishun,618 Medical Clinic (Yishun),Fri,08:00,13:00,480,780,False,8:00am - 1:00pm
+Yishun,618 Medical Clinic (Yishun),Sat,08:00,13:00,480,780,False,8:00am - 1:00pm
+Yishun,618 Medical Clinic (Yishun),Sun,09:00,12:00,540,720,False,9:00am - 12:00pm
+Yishun,618 Medical Clinic (Yishun),PH,09:00,12:00,540,720,False,9:00am - 12:00pm

@@ -1006,10 +1006,21 @@ Bukit Panjang,OneCare Clinic Senja 643,Thurs,6:00pm - 9:00pm,,false
 Bukit Panjang,OneCare Clinic Senja 643,Fri,6:00pm - 9:00pm,,false
 Bukit Panjang,OneCare Clinic Senja 643,Sat,6:00pm - 9:00pm,Check with clinic website for latest updates for clinic's special opening hours on PH,false
 Bukit Panjang,OneCare Clinic Senja 643,Sun,6:00pm - 9:00pm,Check with clinic website for latest updates for clinic's special opening hours on PH,false
-Bukit Panjang,Petir Family Clinic,Mon,8:30am - 1:30pm,,false
-Bukit Panjang,Petir Family Clinic,Tues,8:30am - 1:30pm,,false
-Bukit Panjang,Petir Family Clinic,Wed,8:30am - 1:30pm,,false
-Bukit Panjang,Petir Family Clinic,Thurs,8:30am - 1:30pm,,false
+Bukit Panjang,OneCare Clinic (Bukit Panjang Segar),Mon,8:00am - 3:00pm | 5:00pm - 10:00pm,,false
+Bukit Panjang,OneCare Clinic (Bukit Panjang Segar),Tues,8:00am - 3:00pm | 5:00pm - 9:00pm,,false
+Bukit Panjang,OneCare Clinic (Bukit Panjang Segar),Wed,8:00am - 3:00pm | 5:00pm - 9:00pm,,false
+Bukit Panjang,OneCare Clinic (Bukit Panjang Segar),Thurs,8:00am - 3:00pm | 5:00pm - 9:00pm,,false
+Bukit Panjang,OneCare Clinic (Bukit Panjang Segar),Fri,8:00am - 3:00pm | 5:00pm - 9:00pm,,false
+Bukit Panjang,OneCare Clinic (Bukit Panjang Segar),Sat,8:00am - 3:00pm | 6:00pm - 9:30pm,Check with clinic website for latest updates for clinic's special opening hours on PH,false
+Bukit Panjang,OneCare Clinic (Bukit Panjang Segar),Sun,8:00am - 3:00pm | 6:00pm - 9:30pm,Check with clinic website for latest updates for clinic's special opening hours on PH,false
+Bukit Panjang,Petir Family Clinic,Mon,8:30am - 1:30pm | 2:00pm - 5:00pm | 6:00pm - 9:00pm,(WhatsApp Only),false
+Bukit Panjang,Petir Family Clinic,Tues,8:30am - 1:30pm | 2:00pm - 5:00pm | 6:00pm - 9:00pm,(WhatsApp Only),false
+Bukit Panjang,Petir Family Clinic,Wed,8:30am - 1:30pm | 2:00pm - 5:00pm | 6:00pm - 9:00pm,(WhatsApp Only),false
+Bukit Panjang,Petir Family Clinic,Thurs,8:30am - 1:30pm | 2:00pm - 5:00pm | 6:00pm - 9:00pm,(WhatsApp Only),false
+Bukit Panjang,Petir Family Clinic,Fri,8:30am - 1:30pm | 2:00pm - 5:00pm,,false
+Bukit Panjang,Petir Family Clinic,Sat,8:30am - 12:30pm,,false
+Bukit Panjang,Petir Family Clinic,Sun,8:30am - 12:30pm,,false
+Bukit Panjang,Petir Family Clinic,PH,,Closed,true
 Bukit Panjang,RC’S Family Clinic,Mon,8:00am - 3:00pm,,false
 Bukit Panjang,RC’S Family Clinic,Tues,8:00am - 3:00pm,,false
 Bukit Panjang,RC’S Family Clinic,Wed,8:00am - 3:00pm,,false
@@ -1229,6 +1240,13 @@ Choa Chu Kang,Life Vista Medical Clinic (MRT),Thurs,8:00am - 9:00pm,,false
 Choa Chu Kang,Life Vista Medical Clinic (MRT),Fri,8:00am - 9:00pm,,false
 Choa Chu Kang,Life Vista Medical Clinic (MRT),Sat,8:00am - 9:00pm,,false
 Choa Chu Kang,Life Vista Medical Clinic (MRT),Sun,8:00am - 9:00pm,,false
+Choa Chu Kang,OneCare Clinic (Choa Chu Kang),Mon,8:00am - 3:00pm | 6:00pm - 9:30pm,,false
+Choa Chu Kang,OneCare Clinic (Choa Chu Kang),Tues,8:00am - 3:00pm | 6:00pm - 9:00pm,,false
+Choa Chu Kang,OneCare Clinic (Choa Chu Kang),Wed,8:00am - 3:00pm | 6:00pm - 9:00pm,,false
+Choa Chu Kang,OneCare Clinic (Choa Chu Kang),Thurs,8:00am - 3:00pm | 6:00pm - 9:00pm,,false
+Choa Chu Kang,OneCare Clinic (Choa Chu Kang),Fri,8:00am - 3:00pm | 6:00pm - 9:00pm,,false
+Choa Chu Kang,OneCare Clinic (Choa Chu Kang),Sat,8:00am - 12:00pm,,false
+Choa Chu Kang,OneCare Clinic (Choa Chu Kang),Sun,8:00am - 12:00pm | 6:00pm - 9:00pm,Check with clinic website for latest updates for clinic's special opening hours on PH.,false
 Choa Chu Kang,OneCare Clinic (Keat Hong LRT),Mon,8:00am - 3:00pm | 6:00pm - 9:00pm,,false
 Choa Chu Kang,OneCare Clinic (Keat Hong LRT),Tues,8:00am - 3:00pm | 6:00pm - 9:00pm,,false
 Choa Chu Kang,OneCare Clinic (Keat Hong LRT),Wed,8:00am - 3:00pm | 6:00pm - 9:00pm,,false
@@ -1499,11 +1517,8 @@ Geylang,C3 Family Clinic @ Aljunied Crescent,Fri,7:30am - 1:30pm | 5:30pm - 10:0
 Geylang,C3 Family Clinic @ Aljunied Crescent,Sat,7:30am - 1:30pm,,false
 Geylang,C3 Family Clinic @ Aljunied Crescent,Sun,7:30am - 3:00pm,,false
 Geylang,C3 Family Clinic @ Aljunied Crescent,PH,7:30am - 1:30pm,,false
-Geylang,Frontier Medical (Geylang),Mon,8:30am - 12:30pm | 1:30pm - 4:30pm | 5:30pm - 8:00pm,(WhatsApp Only),false
-Geylang,Frontier Medical (Geylang),Tues,8:30am - 12:30pm | 1:30pm - 4:30pm | 5:30pm - 8:00pm,(WhatsApp Only),false
-Geylang,Frontier Medical (Geylang),Wed,8:30am - 12:30pm | 1:30pm - 4:30pm,,false
-Geylang,Frontier Medical (Geylang),Thurs,8:30am - 12:30pm | 1:30pm - 4:30pm,,false
-Geylang,Frontier Medical (Geylang),Fri,8:30am - 12:30pm | 1:30pm - 4:30pm,,false
+Geylang,Frontier Medical (Geylang),Mon,8:30am - 12:30pm | 1:30pm - 4:30pm | 5:30pm - 8:00pm | 8:30am - 12:30pm | 1:30pm - 4:30pm,(WhatsApp Wed - Fri: Only),false
+Geylang,Frontier Medical (Geylang),Tues,8:30am - 12:30pm | 1:30pm - 4:30pm | 5:30pm - 8:00pm | 8:30am - 12:30pm | 1:30pm - 4:30pm,(WhatsApp Wed - Fri: Only),false
 Geylang,Frontier Medical (Geylang),Sat,8:30am - 12:30pm,,false
 Geylang,Frontier Medical (Geylang),Sun,,Closed,true
 Geylang,Frontier Medical (Geylang),PH,,Closed,true
@@ -2106,14 +2121,14 @@ Kallang,Low Medical 67 Clinic,Fri,8:00am - 12:00pm | 1:00pm - 3:00pm,,false
 Kallang,Low Medical 67 Clinic,Sat,8:00am - 11:30am,,false
 Kallang,Low Medical 67 Clinic,Sun,,Closed,true
 Kallang,Low Medical 67 Clinic,PH,,Closed,true
-Kallang,Medihealth 71 Clinic & Surgery,Mon,8:00am - 8:00pm,,false
-Kallang,Medihealth 71 Clinic & Surgery,Tues,8:00am - 8:00pm,,false
-Kallang,Medihealth 71 Clinic & Surgery,Wed,8:00am - 8:00pm,,false
-Kallang,Medihealth 71 Clinic & Surgery,Thurs,8:00am - 8:00pm,,false
-Kallang,Medihealth 71 Clinic & Surgery,Fri,8:00am - 8:00pm,,false
-Kallang,Medihealth 71 Clinic & Surgery,Sat,8:00am - 8:00pm,,false
-Kallang,Medihealth 71 Clinic & Surgery,Sun,8:00am - 8:00pm,,false
-Kallang,Medihealth 71 Clinic & Surgery,PH,8:00am - 8:00pm,,false
+Kallang,71 Medihealth Clinic & Surgery,Mon,8:00am - 8:00pm,,false
+Kallang,71 Medihealth Clinic & Surgery,Tues,8:00am - 8:00pm,,false
+Kallang,71 Medihealth Clinic & Surgery,Wed,8:00am - 8:00pm,,false
+Kallang,71 Medihealth Clinic & Surgery,Thurs,8:00am - 8:00pm,,false
+Kallang,71 Medihealth Clinic & Surgery,Fri,8:00am - 8:00pm,,false
+Kallang,71 Medihealth Clinic & Surgery,Sat,8:00am - 8:00pm,,false
+Kallang,71 Medihealth Clinic & Surgery,Sun,8:00am - 8:00pm,,false
+Kallang,71 Medihealth Clinic & Surgery,PH,8:00am - 8:00pm,,false
 Kallang,Bridgepoint 39 Health (Kallang),Mon,8:30am - 1:00pm | 2:00pm - 10:00pm,,false
 Kallang,Bridgepoint 39 Health (Kallang),Tues,8:30am - 1:00pm | 2:00pm - 10:00pm,,false
 Kallang,Bridgepoint 39 Health (Kallang),Wed,8:30am - 1:00pm | 2:00pm - 10:00pm,,false
@@ -2130,14 +2145,6 @@ Kallang,T Medical Clinic 5 Kallang,Fri,8:30am - 12:30pm | 6:00pm - 9:00pm,,false
 Kallang,T Medical Clinic 5 Kallang,Sat,9:00am - 12:00pm,,false
 Kallang,T Medical Clinic 5 Kallang,Sun,5:00pm - 9:00pm,,false
 Kallang,T Medical Clinic 5 Kallang,PH,,"Closed, unless otherwise stated (To call the clinic to confirm)",false
-Kent Ridge,Kent Ridge Clinic 1,Mon,9:00am - 1:00pm | 2:00pm - 5:00pm | 6:00pm - 9:00pm,,false
-Kent Ridge,Kent Ridge Clinic 1,Tues,9:00am - 1:00pm | 2:00pm - 5:00pm | 6:00pm - 9:00pm,,false
-Kent Ridge,Kent Ridge Clinic 1,Wed,,Closed,true
-Kent Ridge,Kent Ridge Clinic 1,Thurs,9:00am - 1:00pm,,false
-Kent Ridge,Kent Ridge Clinic 1,Fri,9:00am - 1:00pm | 2:00pm - 5:00pm | 6:00pm - 9:00pm,,false
-Kent Ridge,Kent Ridge Clinic 1,Sat,,Closed,true
-Kent Ridge,Kent Ridge Clinic 1,Sun,,Closed,true
-Kent Ridge,Kent Ridge Clinic 1,PH,,Closed,true
 Kent Ridge,Normanton 63 Medical Clinic (Normanton Park) Pte Ltd,Mon,9:00am - 2:00pm | 6:00pm - 9:00pm,,false
 Kent Ridge,Normanton 63 Medical Clinic (Normanton Park) Pte Ltd,Tues,9:00am - 2:00pm | 6:00pm - 9:00pm,,false
 Kent Ridge,Normanton 63 Medical Clinic (Normanton Park) Pte Ltd,Wed,9:00am - 2:00pm | 6:00pm - 9:00pm,,false
@@ -2202,12 +2209,11 @@ Little India,HMI Medical 12 Centre,Sun,8:00am - 12:00am | 8:00am - 12:00am,(What
 Little India,Little Haven Family Clinic,Mon,8:30am - 12:30pm | 4:30pm - 7:30pm | 8:30am - 12:30pm | 1:30pm - 5:30pm,(WhatsApp only) Tues - Fri:,false
 Little India,Little Haven Family Clinic,Sun,,Closed,true
 Little India,Little Haven Family Clinic,PH,,Closed,true
-Little India,Shifa Clinic and Surgery (Little India),Mon,9:00am - 1:00pm | 2:00pm - 9:00pm | 9:00am - 1:00pm | 2:00pm - 7:00pm,(WhatsApp Only) Sat - Sun:,false
-Little India,Shifa Clinic and Surgery (Little India),Tues,9:00am - 1:00pm | 2:00pm - 9:00pm | 9:00am - 1:00pm | 2:00pm - 7:00pm,(WhatsApp Only) Sat - Sun:,false
-Little India,Shifa Clinic and Surgery (Little India),Wed,9:00am - 1:00pm | 2:00pm - 9:00pm | 9:00am - 1:00pm | 2:00pm - 7:00pm,(WhatsApp Only) Sat - Sun:,false
-Little India,Shifa Clinic and Surgery (Little India),Thurs,9:00am - 1:00pm | 2:00pm - 9:00pm | 9:00am - 1:00pm | 2:00pm - 7:00pm,(WhatsApp Only) Sat - Sun:,false
-Little India,Shifa Clinic and Surgery (Little India),Fri,9:00am - 1:00pm | 2:00pm - 9:00pm | 9:00am - 1:00pm | 2:00pm - 7:00pm,(WhatsApp Only) Sat - Sun:,false
-Little India,Shifa Clinic and Surgery (Little India),PH,9:00am - 1:00pm | 2:00pm - 7:00pm,,false
+Little India,Shifa Clinic and Surgery (Little India),Mon,9:00am - 1:00pm | 2:00pm - 9:00pm,,false
+Little India,Shifa Clinic and Surgery (Little India),Tues,9:00am - 1:00pm | 2:00pm - 9:00pm,,false
+Little India,Shifa Clinic and Surgery (Little India),Wed,9:00am - 1:00pm | 2:00pm - 9:00pm,,false
+Little India,Shifa Clinic and Surgery (Little India),Thurs,9:00am - 1:00pm | 2:00pm - 9:00pm,,false
+Little India,Shifa Clinic and Surgery (Little India),Fri,9:00am - 1:00pm | 2:00pm - 9:00pm,,false
 Little India,Stella Maris Family Clinic & Surgery,Mon,8:00am - 1:00pm,,false
 Little India,Stella Maris Family Clinic & Surgery,Tues,8:00am - 1:00pm,,false
 Little India,Stella Maris Family Clinic & Surgery,Wed,8:00am - 1:00pm | 2:00pm - 6:30pm,,false
@@ -2239,20 +2245,14 @@ Macpherson,Bethesda Medical @MacPherson,Thurs,8:30am - 1:00pm | 2:00pm - 5:30pm,
 Macpherson,Bethesda Medical @MacPherson,Fri,8:30am - 1:00pm | 2:00pm - 5:30pm,,false
 Macpherson,Bethesda Medical @MacPherson,Sat,8:30am - 12:30pm,,false
 Macpherson,Bethesda Medical @MacPherson,Sun,,Closed,true
-Macpherson,Care & Cure Medical Clinic and Surgery,Mon,8:30am - 3:30pm | 4:30pm - 9:00pm | 5:00pm - 9:00pm,(WhatsApp Only) Sat & Sun:,false
-Macpherson,Care & Cure Medical Clinic and Surgery,Tues,8:30am - 3:30pm | 4:30pm - 9:00pm | 5:00pm - 9:00pm,(WhatsApp Only) Sat & Sun:,false
-Macpherson,Care & Cure Medical Clinic and Surgery,Wed,8:30am - 3:30pm | 4:30pm - 9:00pm | 5:00pm - 9:00pm,(WhatsApp Only) Sat & Sun:,false
-Macpherson,Care & Cure Medical Clinic and Surgery,Thurs,8:30am - 3:30pm | 4:30pm - 9:00pm | 5:00pm - 9:00pm,(WhatsApp Only) Sat & Sun:,false
-Macpherson,Care & Cure Medical Clinic and Surgery,Fri,8:30am - 3:30pm | 4:30pm - 9:00pm | 5:00pm - 9:00pm,(WhatsApp Only) Sat & Sun:,false
-Macpherson,Care & Cure Medical Clinic and Surgery,PH,,Closed,true
-Macpherson,Care For You Medical Clinic,Mon,8:00am - 1:00pm | 2:00pm - 5:00pm,,false
-Macpherson,Care For You Medical Clinic,Tues,8:00am - 1:00pm | 2:00pm - 5:00pm,,false
-Macpherson,Care For You Medical Clinic,Wed,8:00am - 1:00pm | 2:00pm - 5:00pm,,false
-Macpherson,Care For You Medical Clinic,Thurs,8:00am - 1:00pm | 2:00pm - 5:00pm,,false
-Macpherson,Care For You Medical Clinic,Fri,8:00am - 1:00pm | 2:00pm - 5:00pm,,false
-Macpherson,Care For You Medical Clinic,Sat,8:00am - 12:00pm,,false
-Macpherson,Care For You Medical Clinic,Sun,,Closed,true
-Macpherson,Care For You Medical Clinic,PH,,Closed,true
+Macpherson,Care & Cure Medical Clinic and Surgery Care For You Medical Clinic,Mon,8:30am - 3:30pm | 4:30pm - 9:00pm | 5:00pm - 9:00pm | 8:00am - 1:00pm | 2:00pm - 5:00pm,(WhatsApp Only) Sat & Sun:,false
+Macpherson,Care & Cure Medical Clinic and Surgery Care For You Medical Clinic,Tues,8:30am - 3:30pm | 4:30pm - 9:00pm | 5:00pm - 9:00pm | 8:00am - 1:00pm | 2:00pm - 5:00pm,(WhatsApp Only) Sat & Sun:,false
+Macpherson,Care & Cure Medical Clinic and Surgery Care For You Medical Clinic,Wed,8:30am - 3:30pm | 4:30pm - 9:00pm | 5:00pm - 9:00pm | 8:00am - 1:00pm | 2:00pm - 5:00pm,(WhatsApp Only) Sat & Sun:,false
+Macpherson,Care & Cure Medical Clinic and Surgery Care For You Medical Clinic,Thurs,8:30am - 3:30pm | 4:30pm - 9:00pm | 5:00pm - 9:00pm | 8:00am - 1:00pm | 2:00pm - 5:00pm,(WhatsApp Only) Sat & Sun:,false
+Macpherson,Care & Cure Medical Clinic and Surgery Care For You Medical Clinic,Fri,8:30am - 3:30pm | 4:30pm - 9:00pm | 5:00pm - 9:00pm | 8:00am - 1:00pm | 2:00pm - 5:00pm,(WhatsApp Only) Sat & Sun:,false
+Macpherson,Care & Cure Medical Clinic and Surgery Care For You Medical Clinic,Sat,8:00am - 12:00pm,,false
+Macpherson,Care & Cure Medical Clinic and Surgery Care For You Medical Clinic,Sun,,Closed,true
+Macpherson,Care & Cure Medical Clinic and Surgery Care For You Medical Clinic,PH,,Closed,true
 Macpherson,FairCare Family Clinic (Macpherson),Mon,8:30am - 9:00pm,,false
 Macpherson,FairCare Family Clinic (Macpherson),Tues,8:30am - 9:00pm,,false
 Macpherson,FairCare Family Clinic (Macpherson),Wed,8:30am - 9:00pm,,false
@@ -2522,14 +2522,22 @@ Pasir Ris,Caring Medical Clinic,Fri,8:30am - 2:00pm | 6:00pm - 9:00pm,,false
 Pasir Ris,Caring Medical Clinic,Sat,8:30am - 12:30pm,,false
 Pasir Ris,Caring Medical Clinic,Sun,8:30am - 2:00pm | 6:00pm - 9:00pm,,false
 Pasir Ris,Caring Medical Clinic,PH,,Closed,true
-Pasir Ris,Clinic10 7 Fullerton Health Hub @ Pasir Ris,Mon,8:30am - 4:15pm | 8:30am - 12:30pm | 1:30pm - 5:30pm | 6:30pm - 8:30pm,,false
-Pasir Ris,Clinic10 7 Fullerton Health Hub @ Pasir Ris,Tues,8:30am - 4:15pm | 8:30am - 12:30pm | 1:30pm - 5:30pm | 6:30pm - 8:30pm,,false
-Pasir Ris,Clinic10 7 Fullerton Health Hub @ Pasir Ris,Wed,8:30am - 4:15pm | 8:30am - 12:30pm | 1:30pm - 5:30pm | 6:30pm - 8:30pm,,false
-Pasir Ris,Clinic10 7 Fullerton Health Hub @ Pasir Ris,Thurs,8:30am - 4:15pm | 8:30am - 12:30pm | 1:30pm - 5:30pm | 6:30pm - 8:30pm,,false
-Pasir Ris,Clinic10 7 Fullerton Health Hub @ Pasir Ris,Fri,8:30am - 4:15pm | 8:30am - 12:30pm | 1:30pm - 5:30pm | 6:30pm - 8:30pm,,false
-Pasir Ris,Clinic10 7 Fullerton Health Hub @ Pasir Ris,Sat,8:30am - 12:30pm | 1:30pm - 5:30pm | 6:30pm - 8:30pm,Closed,false
-Pasir Ris,Clinic10 7 Fullerton Health Hub @ Pasir Ris,Sun,9:00am - 12:00pm | 8:30am - 12:30pm | 1:30pm - 5:30pm | 6:30pm - 8:30pm,,false
-Pasir Ris,Clinic10 7 Fullerton Health Hub @ Pasir Ris,PH,8:30am - 12:30pm | 1:30pm - 5:30pm | 6:30pm - 8:30pm,Closed,false
+Pasir Ris,Clinic10,Mon,8:30am - 4:15pm,,false
+Pasir Ris,Clinic10,Tues,8:30am - 4:15pm,,false
+Pasir Ris,Clinic10,Wed,8:30am - 4:15pm,,false
+Pasir Ris,Clinic10,Thurs,8:30am - 4:15pm,,false
+Pasir Ris,Clinic10,Fri,8:30am - 4:15pm,,false
+Pasir Ris,Clinic10,Sat,,Closed,true
+Pasir Ris,Clinic10,Sun,9:00am - 12:00pm,,false
+Pasir Ris,Clinic10,PH,,Closed,true
+Pasir Ris,Fullerton Health 7 Hub @ Pasir Ris,Mon,8:30am - 12:30pm | 1:30pm - 5:30pm | 6:30pm - 8:30pm,,false
+Pasir Ris,Fullerton Health 7 Hub @ Pasir Ris,Tues,8:30am - 12:30pm | 1:30pm - 5:30pm | 6:30pm - 8:30pm,,false
+Pasir Ris,Fullerton Health 7 Hub @ Pasir Ris,Wed,8:30am - 12:30pm | 1:30pm - 5:30pm | 6:30pm - 8:30pm,,false
+Pasir Ris,Fullerton Health 7 Hub @ Pasir Ris,Thurs,8:30am - 12:30pm | 1:30pm - 5:30pm | 6:30pm - 8:30pm,,false
+Pasir Ris,Fullerton Health 7 Hub @ Pasir Ris,Fri,8:30am - 12:30pm | 1:30pm - 5:30pm | 6:30pm - 8:30pm,,false
+Pasir Ris,Fullerton Health 7 Hub @ Pasir Ris,Sat,8:30am - 12:30pm | 1:30pm - 5:30pm | 6:30pm - 8:30pm,,false
+Pasir Ris,Fullerton Health 7 Hub @ Pasir Ris,Sun,8:30am - 12:30pm | 1:30pm - 5:30pm | 6:30pm - 8:30pm,,false
+Pasir Ris,Fullerton Health 7 Hub @ Pasir Ris,PH,8:30am - 12:30pm | 1:30pm - 5:30pm | 6:30pm - 8:30pm,,false
 Pasir Ris,Hamid Family Clinic & Surgery,Mon,9:00am - 12:00pm | 1:30pm - 3:30pm | 7:00pm - 9:00pm,,false
 Pasir Ris,Hamid Family Clinic & Surgery,Tues,9:00am - 12:00pm | 1:30pm - 3:30pm,,false
 Pasir Ris,Hamid Family Clinic & Surgery,Wed,9:00am - 12:00pm | 1:30pm - 3:30pm | 7:00pm - 9:00pm,,false
@@ -2828,11 +2836,11 @@ Raffles Place,Clinic @ The Sail 2,Fri,8:15am - 12:30pm | 2:00pm - 4:30pm,,false
 Raffles Place,Clinic @ The Sail 2,Sat,,Closed,true
 Raffles Place,Clinic @ The Sail 2,Sun,,Closed,true
 Raffles Place,Clinic @ The Sail 2,PH,,Closed,true
-Raffles Place,Pinnacle Medical Centre (Raffles Place),Mon,8:30am - 1:00pm | 2:00pm - 6:00pm,(WhatsApp,false
-Raffles Place,Pinnacle Medical Centre (Raffles Place),Tues,8:30am - 1:00pm | 2:00pm - 6:00pm,(WhatsApp,false
-Raffles Place,Pinnacle Medical Centre (Raffles Place),Wed,8:30am - 1:00pm | 2:00pm - 6:00pm,(WhatsApp,false
-Raffles Place,Pinnacle Medical Centre (Raffles Place),Thurs,8:30am - 1:00pm | 2:00pm - 6:00pm,(WhatsApp,false
-Raffles Place,Pinnacle Medical Centre (Raffles Place),Fri,8:30am - 1:00pm | 2:00pm - 6:00pm,(WhatsApp,false
+Raffles Place,Pinnacle Medical Centre (Raffles Place),Mon,8:30am - 1:00pm | 2:00pm - 6:00pm,,false
+Raffles Place,Pinnacle Medical Centre (Raffles Place),Tues,8:30am - 1:00pm | 2:00pm - 6:00pm,,false
+Raffles Place,Pinnacle Medical Centre (Raffles Place),Wed,8:30am - 1:00pm | 2:00pm - 6:00pm,,false
+Raffles Place,Pinnacle Medical Centre (Raffles Place),Thurs,8:30am - 1:00pm | 2:00pm - 6:00pm,,false
+Raffles Place,Pinnacle Medical Centre (Raffles Place),Fri,8:30am - 1:00pm | 2:00pm - 6:00pm,,false
 Raffles Place,Pinnacle Medical Centre (Raffles Place),Sat,,Closed,true
 Raffles Place,Pinnacle Medical Centre (Raffles Place),Sun,,Closed,true
 Redhill,HeartlandHealth (Redhill),Mon,8:00am - 1:00pm | 6:00pm - 11:00pm,,false
@@ -3065,14 +3073,11 @@ Sengkang,Our Fernvale Family Clinic,Fri,8:00am - 1:00pm | 5:30pm - 9:00pm,,false
 Sengkang,Our Fernvale Family Clinic,Sat,3:00pm - 6:00pm,,false
 Sengkang,Our Fernvale Family Clinic,Sun,8:00am - 1:00pm | 5:30pm - 9:00pm,,false
 Sengkang,Our Fernvale Family Clinic,PH,,Closed,true
-Sengkang,Pinnacle Family,Mon,8:00am - 1:00pm,,false
-Sengkang,Clinic (Sengkang),Tues,8:00am - 1:00pm | 2:00pm - 4:30pm | 6:00pm - 9:00pm,,false
-Sengkang,Clinic (Sengkang),Wed,8:00am - 1:00pm | 2:00pm - 4:30pm | 6:00pm - 9:00pm,,false
-Sengkang,Clinic (Sengkang),Thurs,8:00am - 1:00pm | 2:00pm - 4:30pm | 6:00pm - 9:00pm,,false
-Sengkang,Clinic (Sengkang),Fri,8:00am - 1:00pm | 2:00pm - 4:30pm,,false
-Sengkang,Clinic (Sengkang),Sat,9:00am - 1:00pm,,false
-Sengkang,Clinic (Sengkang),Sun,9:00am - 1:00pm,,false
-Sengkang,Clinic (Sengkang),PH,,Closed,true
+Sengkang,Pinnacle Family Clinic (Sengkang),Mon,8:00am - 1:00pm | 2:00pm - 5:00pm | 6:00pm - 9:00pm | 8:00am - 1:00pm | 2:00pm - 4:30pm | 6:00pm - 9:00pm,(WhatsApp Tues - Thurs: Only),false
+Sengkang,Pinnacle Family Clinic (Sengkang),Fri,8:00am - 1:00pm | 2:00pm - 4:30pm,,false
+Sengkang,Pinnacle Family Clinic (Sengkang),Sat,9:00am - 1:00pm,,false
+Sengkang,Pinnacle Family Clinic (Sengkang),Sun,9:00am - 1:00pm,,false
+Sengkang,Pinnacle Family Clinic (Sengkang),PH,,Closed,true
 Sengkang,ProHealth Medical Group @ Buangkok,Mon,8:00am - 10:00pm,,false
 Sengkang,ProHealth Medical Group @ Buangkok,Tues,8:00am - 10:00pm,,false
 Sengkang,ProHealth Medical Group @ Buangkok,Wed,8:00am - 10:00pm,,false
@@ -3155,11 +3160,11 @@ Serangoon,DA Clinic @ Potong Pasir,Fri,8:30am - 12:00pm | 1:00pm - 4:00pm | 6:00
 Serangoon,DA Clinic @ Potong Pasir,Sat,8:30am - 12:00pm,,false
 Serangoon,DA Clinic @ Potong Pasir,Sun,8:30am - 12:00pm,,false
 Serangoon,DA Clinic @ Potong Pasir,PH,,To call the clinic to confirm,false
-Serangoon,Dr+ Medical & Paincare Kovan,Mon,8:30am - 2:30pm | 6:00pm - 10:00pm | 8:30am - 12:30pm,(WhatsApp Only) Sat & Sun: *Clinic’s last registration is 15 minutes before closing time.,false
-Serangoon,Dr+ Medical & Paincare Kovan,Tues,8:30am - 2:30pm | 6:00pm - 10:00pm | 8:30am - 12:30pm,(WhatsApp Only) Sat & Sun: *Clinic’s last registration is 15 minutes before closing time.,false
-Serangoon,Dr+ Medical & Paincare Kovan,Wed,8:30am - 2:30pm | 6:00pm - 10:00pm | 8:30am - 12:30pm,(WhatsApp Only) Sat & Sun: *Clinic’s last registration is 15 minutes before closing time.,false
-Serangoon,Dr+ Medical & Paincare Kovan,Thurs,8:30am - 2:30pm | 6:00pm - 10:00pm | 8:30am - 12:30pm,(WhatsApp Only) Sat & Sun: *Clinic’s last registration is 15 minutes before closing time.,false
-Serangoon,Dr+ Medical & Paincare Kovan,Fri,8:30am - 2:30pm | 6:00pm - 10:00pm | 8:30am - 12:30pm,(WhatsApp Only) Sat & Sun: *Clinic’s last registration is 15 minutes before closing time.,false
+Serangoon,Dr+ Medical & Paincare Kovan,Mon,8:30am - 2:30pm | 6:00pm - 10:00pm | 8:30am - 12:30pm,(WhatsApp Sat & Sun: Only) *Clinic’s last registration is 15 minutes before closing time.,false
+Serangoon,Dr+ Medical & Paincare Kovan,Tues,8:30am - 2:30pm | 6:00pm - 10:00pm | 8:30am - 12:30pm,(WhatsApp Sat & Sun: Only) *Clinic’s last registration is 15 minutes before closing time.,false
+Serangoon,Dr+ Medical & Paincare Kovan,Wed,8:30am - 2:30pm | 6:00pm - 10:00pm | 8:30am - 12:30pm,(WhatsApp Sat & Sun: Only) *Clinic’s last registration is 15 minutes before closing time.,false
+Serangoon,Dr+ Medical & Paincare Kovan,Thurs,8:30am - 2:30pm | 6:00pm - 10:00pm | 8:30am - 12:30pm,(WhatsApp Sat & Sun: Only) *Clinic’s last registration is 15 minutes before closing time.,false
+Serangoon,Dr+ Medical & Paincare Kovan,Fri,8:30am - 2:30pm | 6:00pm - 10:00pm | 8:30am - 12:30pm,(WhatsApp Sat & Sun: Only) *Clinic’s last registration is 15 minutes before closing time.,false
 Serangoon,Dr+ Medical & Paincare Kovan,PH,,Closed,true
 Serangoon,GoClinic Serangoon,Mon,8:30am - 3:00pm,,false
 Serangoon,GoClinic Serangoon,Tues,8:30am - 3:00pm,,false
@@ -3356,13 +3361,12 @@ Tanjong Pagar,AscendCare Medical Clinic,Fri,9:00am - 12:30pm | 1:30pm - 5:00pm,,
 Tanjong Pagar,AscendCare Medical Clinic,Sat,,Closed,true
 Tanjong Pagar,AscendCare Medical Clinic,Sun,,Closed,true
 Tanjong Pagar,AscendCare Medical Clinic,PH,,Closed,true
-Tanjong Pagar,Beacon Medical,Mon,8:30am - 12:00pm,,false
-Tanjong Pagar,Beacon Medical,Tues,8:30am - 12:00pm,,false
-Tanjong Pagar,Beacon Medical,Wed,8:30am - 12:00pm,,false
-Tanjong Pagar,Beacon Medical,Thurs,8:30am - 12:00pm,,false
-Tanjong Pagar,Beacon Medical,Fri,8:30am - 12:00pm,,false
-Tanjong Pagar,Clinic Tanjong Pagar,Sun,,Closed,true
-Tanjong Pagar,Clinic Tanjong Pagar,PH,,Closed,true
+Tanjong Pagar,Beacon Medical Clinic Tanjong Pagar,Mon,8:30am - 12:00pm | 1:00pm - 5:00pm,,false
+Tanjong Pagar,Beacon Medical Clinic Tanjong Pagar,Tues,8:30am - 12:00pm | 1:00pm - 5:00pm,,false
+Tanjong Pagar,Beacon Medical Clinic Tanjong Pagar,Wed,8:30am - 12:00pm | 1:00pm - 5:00pm,,false
+Tanjong Pagar,Beacon Medical Clinic Tanjong Pagar,Thurs,8:30am - 12:00pm | 1:00pm - 5:00pm,,false
+Tanjong Pagar,Beacon Medical Clinic Tanjong Pagar,Fri,8:30am - 12:00pm | 1:00pm - 5:00pm,,false
+Tanjong Pagar,Beacon Medical Clinic Tanjong Pagar,Sat,8:30am - 1:00pm,(WhatsApp Closed on Sun & PH Only),false
 Tanjong Pagar,Bridgepoint Health,Mon,8:00am - 1:30pm,,false
 Tanjong Pagar,Bridgepoint Health,Wed,8:00am - 1:30pm,,false
 Tanjong Pagar,(Everton Park Clinic),Tues,8:00am - 1:30pm | 6:30pm - 9:30pm,,false
@@ -3726,10 +3730,11 @@ Toa Payoh,Joyce & 178 Partners Family Clinic,Fri,8:30am - 1:00pm,,false
 Toa Payoh,Joyce & 178 Partners Family Clinic,Sat,2:00pm - 4:00pm,(Please call the clinic to confirm),false
 Toa Payoh,Joyce & 178 Partners Family Clinic,Sun,,Closed,true
 Toa Payoh,Joyce & 178 Partners Family Clinic,PH,,Closed,true
-Toa Payoh,Finest Health 19 Medical Centre,Mon,8:30am - 12:30pm | 7:00pm - 10:00pm | 8:30am - 12:30pm,"(WhatsApp Only) Tues, Thurs, Fri & Sat:",false
-Toa Payoh,Finest Health 19 Medical Centre,Wed,8:30am - 12:30pm | 7:00pm - 10:00pm | 8:30am - 12:30pm,"(WhatsApp Only) Tues, Thurs, Fri & Sat:",false
-Toa Payoh,Finest Health 19 Medical Centre,Sun,,Closed,true
-Toa Payoh,Finest Health 19 Medical Centre,PH,,Closed,true
+Toa Payoh,Finest Health 19 Medical Centre,Mon,8:30am - 12:30pm | 7:00pm - 10:00pm,,false
+Toa Payoh,Finest Health 19 Medical Centre,Tues,8:30am - 12:30pm,(WhatsApp & Sat: Only) Closed on Sun & PH,false
+Toa Payoh,Finest Health 19 Medical Centre,Wed,8:30am - 12:30pm | 7:00pm - 10:00pm,,false
+Toa Payoh,Finest Health 19 Medical Centre,Thurs,8:30am - 12:30pm,(WhatsApp & Sat: Only) Closed on Sun & PH,false
+Toa Payoh,Finest Health 19 Medical Centre,Fri,8:30am - 12:30pm,(WhatsApp & Sat: Only) Closed on Sun & PH,false
 Toa Payoh,Healthcare United 70 Toa,Mon,8:00am - 1:00pm | 2:00pm - 5:00pm,,false
 Toa Payoh,Healthcare United 70 Toa,Tues,8:00am - 1:00pm | 2:00pm - 5:00pm,,false
 Toa Payoh,Healthcare United 70 Toa,Wed,8:00am - 1:00pm | 2:00pm - 5:00pm,,false
@@ -3778,22 +3783,14 @@ Toa Payoh,Woodleigh Family Clinic,Fri,8:30am - 1:30pm | 5:30pm - 9:00pm,,false
 Toa Payoh,Woodleigh Family Clinic,Sat,8:30am - 12:30pm,,false
 Toa Payoh,Woodleigh Family Clinic,Sun,8:30am - 12:30pm | 5:30pm - 9:00pm,,false
 Toa Payoh,Woodleigh Family Clinic,PH,,Closed,true
-Toa Payoh,Bidadari Clinic,Mon,8:30am - 12:30pm | 1:00pm - 5:00pm,,false
-Toa Payoh,Bidadari Clinic,Tues,8:30am - 12:30pm | 1:00pm - 5:00pm,,false
-Toa Payoh,Bidadari Clinic,Wed,8:30am - 12:30pm | 1:00pm - 5:00pm,,false
-Toa Payoh,Bidadari Clinic,Thurs,8:30am - 12:30pm | 1:00pm - 5:00pm,,false
-Toa Payoh,Bidadari Clinic,Fri,8:30am - 12:30pm | 1:00pm - 5:00pm,,false
-Toa Payoh,Bidadari Clinic,Sat,8:30am - 12:30pm,,false
-Toa Payoh,Bidadari Clinic,Sun,,Closed,true
-Toa Payoh,Bidadari Clinic,PH,,Closed,true
-Toa Payoh,Unihealth 24- 178 Hours Clinic (Toa Payoh),Mon,,24 hours,false
-Toa Payoh,Unihealth 24- 178 Hours Clinic (Toa Payoh),Tues,,24 hours,false
-Toa Payoh,Unihealth 24- 178 Hours Clinic (Toa Payoh),Wed,,24 hours,false
-Toa Payoh,Unihealth 24- 178 Hours Clinic (Toa Payoh),Thurs,,24 hours,false
-Toa Payoh,Unihealth 24- 178 Hours Clinic (Toa Payoh),Fri,,24 hours,false
-Toa Payoh,Unihealth 24- 178 Hours Clinic (Toa Payoh),Sat,,24 hours,false
-Toa Payoh,Unihealth 24- 178 Hours Clinic (Toa Payoh),Sun,,24 hours,false
-Toa Payoh,Unihealth 24- 178 Hours Clinic (Toa Payoh),PH,,24 hours,false
+Toa Payoh,Bidadari Clinic 178 Unihealth 24 Hours Clinic (Toa Payoh),Mon,8:30am - 12:30pm | 1:00pm - 5:00pm,24 hours,false
+Toa Payoh,Bidadari Clinic 178 Unihealth 24 Hours Clinic (Toa Payoh),Tues,8:30am - 12:30pm | 1:00pm - 5:00pm,24 hours,false
+Toa Payoh,Bidadari Clinic 178 Unihealth 24 Hours Clinic (Toa Payoh),Wed,8:30am - 12:30pm | 1:00pm - 5:00pm,24 hours,false
+Toa Payoh,Bidadari Clinic 178 Unihealth 24 Hours Clinic (Toa Payoh),Thurs,8:30am - 12:30pm | 1:00pm - 5:00pm,24 hours,false
+Toa Payoh,Bidadari Clinic 178 Unihealth 24 Hours Clinic (Toa Payoh),Fri,8:30am - 12:30pm | 1:00pm - 5:00pm,24 hours,false
+Toa Payoh,Bidadari Clinic 178 Unihealth 24 Hours Clinic (Toa Payoh),Sat,8:30am - 12:30pm,24 hours,false
+Toa Payoh,Bidadari Clinic 178 Unihealth 24 Hours Clinic (Toa Payoh),Sun,,Closed | 24 hours,true
+Toa Payoh,Bidadari Clinic 178 Unihealth 24 Hours Clinic (Toa Payoh),PH,,Closed | 24 hours,true
 Toa Payoh,Union Medical 148 Clinic & Surgery (Toa Payoh),Mon,8:30am - 2:00pm | 6:00pm - 9:00pm,,false
 Toa Payoh,Union Medical 148 Clinic & Surgery (Toa Payoh),Tues,8:30am - 2:00pm | 6:00pm - 9:00pm,,false
 Toa Payoh,Union Medical 148 Clinic & Surgery (Toa Payoh),Wed,8:30am - 2:00pm | 6:00pm - 9:00pm,,false
@@ -4243,11 +4240,11 @@ Yishun,Uniq Medical 925 Clinic (Yishun),Fri,9:00am - 1:00pm | 6:00pm - 9:00pm,,f
 Yishun,Uniq Medical 925 Clinic (Yishun),Sat,9:00am - 1:00pm,,false
 Yishun,Uniq Medical 925 Clinic (Yishun),Sun,,Closed,true
 Yishun,Uniq Medical 925 Clinic (Yishun),PH,9:00am - 1:00pm,,false
-Yishun,Medical Clinic 618 (Yishun),Mon,8:00am - 1:00pm | 6:00pm - 9:00pm,,false
-Yishun,Medical Clinic 618 (Yishun),Tues,8:00am - 1:00pm | 6:00pm - 9:00pm,,false
-Yishun,Medical Clinic 618 (Yishun),Wed,8:00am - 1:00pm | 6:00pm - 9:00pm,,false
-Yishun,Medical Clinic 618 (Yishun),Thurs,8:00am - 1:00pm | 6:00pm - 9:00pm,,false
-Yishun,Medical Clinic 618 (Yishun),Fri,8:00am - 1:00pm,,false
-Yishun,Medical Clinic 618 (Yishun),Sat,8:00am - 1:00pm,,false
-Yishun,Medical Clinic 618 (Yishun),Sun,9:00am - 12:00pm,,false
-Yishun,Medical Clinic 618 (Yishun),PH,9:00am - 12:00pm,,false
+Yishun,618 Medical Clinic (Yishun),Mon,8:00am - 1:00pm | 6:00pm - 9:00pm,,false
+Yishun,618 Medical Clinic (Yishun),Tues,8:00am - 1:00pm | 6:00pm - 9:00pm,,false
+Yishun,618 Medical Clinic (Yishun),Wed,8:00am - 1:00pm | 6:00pm - 9:00pm,,false
+Yishun,618 Medical Clinic (Yishun),Thurs,8:00am - 1:00pm | 6:00pm - 9:00pm,,false
+Yishun,618 Medical Clinic (Yishun),Fri,8:00am - 1:00pm,,false
+Yishun,618 Medical Clinic (Yishun),Sat,8:00am - 1:00pm,,false
+Yishun,618 Medical Clinic (Yishun),Sun,9:00am - 12:00pm,,false
+Yishun,618 Medical Clinic (Yishun),PH,9:00am - 12:00pm,,false
