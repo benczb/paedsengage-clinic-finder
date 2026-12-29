@@ -1876,8 +1876,7 @@
     "location": "Ang Mo Kio",
     "clinic_name": "Procare GP Clinic Mayflower",
     "doctors": [
-      "Dr Madeleine Tan Qiao Si Chee Wei",
-      "Dr Samuel Tham"
+      "Dr Samuel Tham Chee Wei"
     ],
     "address": "163 Ang Mo Kio, Avenue 4, #01-436, Singapore 560163",
     "contacts": [
@@ -10916,13 +10915,13 @@
     "doctors": [
       "Dr Cheong Lee Ching"
     ],
-    "address": "84 Bedok North Street, 4, #01-65, Singapore 460084",
+    "address": "84 Bedok North, Street 4, #01-65, Singapore 460084",
     "contacts": [
       "64448134"
     ],
     "contact_primary": "64448134",
     "contact_notes": [],
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Thai+Shen+Family+Clinic+Pte+Ltd%2C+84+Bedok+North+Street%2C+4%2C+%2301-65%2C+Singapore+460084",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Thai+Shen+Family+Clinic+Pte+Ltd%2C+84+Bedok+North%2C+Street+4%2C+%2301-65%2C+Singapore+460084",
     "operating_hours_text": [
       "Mon: 8.30am - 12:00pm 7:00pm - 8:30pm",
       "Tues, Wed & Fri 8.30am - 12:00pm 1:00pm - 3:00pm",
@@ -13411,7 +13410,7 @@
   },
   {
     "location": "Bishan",
-    "clinic_name": "OneCare Clinic (Bishan)",
+    "clinic_name": "HMI OneCare Clinic (Bishan)",
     "doctors": [
       "Dr Yong Fang Yue"
     ],
@@ -13421,7 +13420,7 @@
     ],
     "contact_primary": "65133439",
     "contact_notes": [],
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=OneCare+Clinic+%28Bishan%29%2C+279+Bishan+Street+24%2C+%2301-44%2C+Singapore+570279",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=HMI+OneCare+Clinic+%28Bishan%29%2C+279+Bishan+Street+24%2C+%2301-44%2C+Singapore+570279",
     "operating_hours_text": [
       "Mon: 8:00am - 3:00pm 5:30pm - 9:30pm",
       "Tues - Fri: 8:00am - 3:00pm 5:30pm - 9:00pm",
@@ -14353,7 +14352,7 @@
   },
   {
     "location": "Boon Lay",
-    "clinic_name": "OneCare Clinic (Boon Lay)",
+    "clinic_name": "HMI OneCare Clinic (Boon Lay)",
     "doctors": [
       "Dr Chow Yong Sheng"
     ],
@@ -14363,7 +14362,7 @@
     ],
     "contact_primary": "61611580",
     "contact_notes": [],
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=OneCare+Clinic+%28Boon+Lay%29%2C+221+Boon+Lay+Place%2C+%2301-152%2C+Boon+Lay+Shopping%2C+Centre%2C+Singapore+640221",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=HMI+OneCare+Clinic+%28Boon+Lay%29%2C+221+Boon+Lay+Place%2C+%2301-152%2C+Boon+Lay+Shopping%2C+Centre%2C+Singapore+640221",
     "operating_hours_text": [
       "Mon - Sun: 8:00am - 4:00pm 5:00pm - 10:00pm",
       "PH: Open at selected timing (To call the clinic to confirm)"
@@ -17562,7 +17561,8 @@
     "location": "Bukit Batok",
     "clinic_name": "HHOM Health",
     "doctors": [
-      "Dr Jereme Cheong"
+      "Dr Jereme Cheong",
+      "Dr Yang Yuxiu"
     ],
     "address": "469A Bukit Batok West, Avenue 9, #03-401, Singapore 651469",
     "contacts": [
@@ -18483,7 +18483,7 @@
   },
   {
     "location": "Bukit Batok",
-    "clinic_name": "OneCare Clinic (Bukit Batok West)",
+    "clinic_name": "HMI OneCare Clinic (Bukit Batok West)",
     "doctors": [
       "Dr Chia Daryl"
     ],
@@ -18493,7 +18493,7 @@
     ],
     "contact_primary": "69708649",
     "contact_notes": [],
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=OneCare+Clinic+%28Bukit+Batok+West%29%2C+440+Bukit+Batok+West%2C+Avenue+8%2C+%2301-07%2C+Singapore+650440",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=HMI+OneCare+Clinic+%28Bukit+Batok+West%29%2C+440+Bukit+Batok+West%2C+Avenue+8%2C+%2301-07%2C+Singapore+650440",
     "operating_hours_text": [
       "Mon - Fri: 8:00am - 2:00pm 6:00pm - 9:00pm",
       "Sat & Sun: 9:00am - 12:00pm",
@@ -18660,7 +18660,7 @@
   },
   {
     "location": "Bukit Batok",
-    "clinic_name": "OneCare Clinic (Bukit Gombak MRT)",
+    "clinic_name": "HMI OneCare Clinic (Bukit Gombak MRT)",
     "doctors": [
       "Dr Gamit Vikram Kumar"
     ],
@@ -18670,7 +18670,7 @@
     ],
     "contact_primary": "62558472",
     "contact_notes": [],
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=OneCare+Clinic+%28Bukit+Gombak+MRT%29%2C+802+Bukit+Batok+West%2C+Avenue+5%2C+%2301-16%2C+Bukit+Gombak+MRT%2C+Singapore+659083",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=HMI+OneCare+Clinic+%28Bukit+Gombak+MRT%29%2C+802+Bukit+Batok+West%2C+Avenue+5%2C+%2301-16%2C+Bukit+Gombak+MRT%2C+Singapore+659083",
     "operating_hours_text": [
       "Mon - Fri: 8:00am - 3:00pm 5:00pm - 9:30pm",
       "Sat: 8:00am - 1:00pm",
@@ -21780,7 +21780,7 @@
   },
   {
     "location": "Bukit Panjang",
-    "clinic_name": "OneCare Clinic (Bangkit)",
+    "clinic_name": "HMI OneCare Clinic (Bangkit)",
     "doctors": [
       "Dr Amreena Shamit",
       "Dr Chow Yong Sheng"
@@ -21791,7 +21791,7 @@
     ],
     "contact_primary": "65677458",
     "contact_notes": [],
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=OneCare+Clinic+%28Bangkit%29%2C+260+Bangkit+Road%2C+%2301-15%2C+Singapore+670260",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=HMI+OneCare+Clinic+%28Bangkit%29%2C+260+Bangkit+Road%2C+%2301-15%2C+Singapore+670260",
     "operating_hours_text": [
       "Mon - Sun: 8:00am - 4:00pm 5:00pm - 10:00pm Check with clinic website for latest updates for clinic's special opening hours on PH"
     ],
@@ -21978,9 +21978,8 @@
   },
   {
     "location": "Bukit Panjang",
-    "clinic_name": "OneCare Clinic (Senja 642)",
+    "clinic_name": "HMI OneCare Clinic (Senja 642)",
     "doctors": [
-      "Dr Azri Bohari",
       "Dr Amreena Shamit"
     ],
     "address": "642 Senja Close, #01-07, Singapore 670642",
@@ -21989,7 +21988,7 @@
     ],
     "contact_primary": "65134307",
     "contact_notes": [],
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=OneCare+Clinic+%28Senja+642%29%2C+642+Senja+Close%2C+%2301-07%2C+Singapore+670642",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=HMI+OneCare+Clinic+%28Senja+642%29%2C+642+Senja+Close%2C+%2301-07%2C+Singapore+670642",
     "operating_hours_text": [
       "Mon - Thurs: 8:00am - 3:00pm 5:30pm - 9:30pm",
       "Fri: 8:00am - 3:00pm",
@@ -22144,7 +22143,7 @@
   },
   {
     "location": "Bukit Panjang",
-    "clinic_name": "OneCare Clinic Senja 643",
+    "clinic_name": "HMI OneCare Clinic Senja 643",
     "doctors": [
       "Dr Amreena Shamit"
     ],
@@ -22154,7 +22153,7 @@
     ],
     "contact_primary": "65139533",
     "contact_notes": [],
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=OneCare+Clinic+Senja+643%2C+643+Senja+Cl%2C+%2301-03%2C+Singapore+670643",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=HMI+OneCare+Clinic+Senja+643%2C+643+Senja+Cl%2C+%2301-03%2C+Singapore+670643",
     "operating_hours_text": [
       "Mon, Tues, 8:00am - 1:00pm",
       "Thurs & Fri: 6:00pm - 9:00pm",
@@ -22278,7 +22277,7 @@
   },
   {
     "location": "Bukit Panjang",
-    "clinic_name": "OneCare Clinic (Bukit Panjang Segar)",
+    "clinic_name": "HMI OneCare Clinic (Bukit Panjang Segar)",
     "doctors": [
       "Dr Tan Jun Yuan"
     ],
@@ -22288,7 +22287,7 @@
     ],
     "contact_primary": "62508533",
     "contact_notes": [],
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=OneCare+Clinic+%28Bukit+Panjang+Segar%29%2C+547+Segar+Road%2C+%2301-05%2C+Segar+Vale%2C+Singapore+67047",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=HMI+OneCare+Clinic+%28Bukit+Panjang+Segar%29%2C+547+Segar+Road%2C+%2301-05%2C+Segar+Vale%2C+Singapore+67047",
     "operating_hours_text": [
       "Mon: 8:00am - 3:00pm 5:00pm - 10:00pm",
       "Tues - Fri: 8:00am - 3:00pm 5:00pm - 9:00pm",
@@ -24990,7 +24989,8 @@
     "location": "Buona Vista",
     "clinic_name": "Family Clinic (Ghim Moh)",
     "doctors": [
-      "Dr Indora Tanudin"
+      "Dr Indora Tanudin",
+      "Dr Goh Ser Yiao"
     ],
     "address": "25 Ghim Moh Link, #01-08, Singapore 270025",
     "contacts": [
@@ -27299,7 +27299,7 @@
   },
   {
     "location": "Choa Chu Kang",
-    "clinic_name": "OneCare Clinic (Choa Chu Kang)",
+    "clinic_name": "HMI OneCare Clinic (Choa Chu Kang)",
     "doctors": [
       "Dr Poh Zhongxian Adrian",
       "Dr Lee Yanqing"
@@ -27310,7 +27310,7 @@
     ],
     "contact_primary": "67666146",
     "contact_notes": [],
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=OneCare+Clinic+%28Choa+Chu+Kang%29%2C+810+Choa+Chu+Kang%2C+Avenue+7%2C+%2301-09%2C+Keat+Hong+Colours%2C+Singapore+680810",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=HMI+OneCare+Clinic+%28Choa+Chu+Kang%29%2C+810+Choa+Chu+Kang%2C+Avenue+7%2C+%2301-09%2C+Keat+Hong+Colours%2C+Singapore+680810",
     "operating_hours_text": [
       "Mon: 8:00am - 3:00pm 6:00pm - 9:30pm",
       "Tues - Fri: 8:00am - 3:00pm 6:00pm - 9:00pm",
@@ -27480,7 +27480,7 @@
   },
   {
     "location": "Choa Chu Kang",
-    "clinic_name": "OneCare Clinic (Keat Hong LRT)",
+    "clinic_name": "HMI OneCare Clinic (Keat Hong LRT)",
     "doctors": [
       "Dr Tan Jun Yuan"
     ],
@@ -27490,7 +27490,7 @@
     ],
     "contact_primary": "69700323",
     "contact_notes": [],
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=OneCare+Clinic+%28Keat+Hong+LRT%29%2C+818+Choa+Chu+Kang%2C+Avenue+1%2C+%2301-08%2C+Singapore+680818",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=HMI+OneCare+Clinic+%28Keat+Hong+LRT%29%2C+818+Choa+Chu+Kang%2C+Avenue+1%2C+%2301-08%2C+Singapore+680818",
     "operating_hours_text": [
       "Mon - Fri: 8:00am - 3:00pm 6:00pm - 9:00pm",
       "Sat: 8:00am - 12:00pm",
@@ -29932,7 +29932,7 @@
   },
   {
     "location": "Clementi",
-    "clinic_name": "OneCare Clinic (Clementi)",
+    "clinic_name": "HMI OneCare Clinic (Clementi)",
     "doctors": [
       "Dr Poh Zhongxian Adrian"
     ],
@@ -29942,7 +29942,7 @@
     ],
     "contact_primary": "69709300",
     "contact_notes": [],
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=OneCare+Clinic+%28Clementi%29%2C+449+Clementi%2C+Avenue+3%2C+%2301-241%2C+Lot+C%2C+Singapore+120449",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=HMI+OneCare+Clinic+%28Clementi%29%2C+449+Clementi%2C+Avenue+3%2C+%2301-241%2C+Lot+C%2C+Singapore+120449",
     "operating_hours_text": [
       "Mon -Thurs: 8:00am - 3:00pm 6:00pm - 9:00pm",
       "Fri: 8:00am - 3:00pm",
@@ -31575,7 +31575,7 @@
   },
   {
     "location": "Eunos",
-    "clinic_name": "OneCare Clinic (Ubi)",
+    "clinic_name": "HMI OneCare Clinic (Ubi)",
     "doctors": [
       "Dr Justin Lee Jian Zhen"
     ],
@@ -31585,7 +31585,7 @@
     ],
     "contact_primary": "65141708",
     "contact_notes": [],
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=OneCare+Clinic+%28Ubi%29%2C+302+Ubi+Avenue+1%2C+%2301-13%2C+Singapore+400302",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=HMI+OneCare+Clinic+%28Ubi%29%2C+302+Ubi+Avenue+1%2C+%2301-13%2C+Singapore+400302",
     "operating_hours_text": [
       "Mon - Fri: 8:00am - 3:00pm 5:30pm - 9:00pm",
       "Sat & Sun: 8:00am - 1:00pm",
@@ -40998,9 +40998,9 @@
   },
   {
     "location": "Jurong East",
-    "clinic_name": "OneCare Clinic (Jurong East)",
+    "clinic_name": "HMI OneCare Clinic (Jurong East)",
     "doctors": [
-      "Dr Helen Thong Yen Sims"
+      "Dr Helen Thong Yen Sim"
     ],
     "address": "131 Jurong Gateway, Road, #01-245, Singapore 600131",
     "contacts": [
@@ -41008,7 +41008,7 @@
     ],
     "contact_primary": "65130515",
     "contact_notes": [],
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=OneCare+Clinic+%28Jurong+East%29%2C+131+Jurong+Gateway%2C+Road%2C+%2301-245%2C+Singapore+600131",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=HMI+OneCare+Clinic+%28Jurong+East%29%2C+131+Jurong+Gateway%2C+Road%2C+%2301-245%2C+Singapore+600131",
     "operating_hours_text": [
       "Mon - Fri: 8:00am - 3:00pm 5:30pm - 9:00pm",
       "Sat & Sun: 8:30am - 12:30pm",
@@ -41175,7 +41175,7 @@
   },
   {
     "location": "Jurong East",
-    "clinic_name": "OneCare Clinic (Jurong West)",
+    "clinic_name": "HMI OneCare Clinic (Jurong West)",
     "doctors": [
       "Dr Nicholas Syn Li Xun"
     ],
@@ -41185,7 +41185,7 @@
     ],
     "contact_primary": "65131475",
     "contact_notes": [],
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=OneCare+Clinic+%28Jurong+West%29%2C+504+Jurong+West%2C+Street+51%2C+%2301-217%2C+Singapore+640504",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=HMI+OneCare+Clinic+%28Jurong+West%29%2C+504+Jurong+West%2C+Street+51%2C+%2301-217%2C+Singapore+640504",
     "operating_hours_text": [
       "Mon: 8:00am - 3:00pm 5:30pm - 9:30pm",
       "Tues - Fri: 8:00am - 3:00pm 5:30pm - 9:00pm",
@@ -41673,6 +41673,216 @@
             "Closed"
           ],
           "is_closed": true
+        },
+        {
+          "day": "PH",
+          "time_blocks": [],
+          "notes": [
+            "Closed"
+          ],
+          "is_closed": true
+        }
+      ],
+      "general_notes": []
+    }
+  },
+  {
+    "location": "Jurong East",
+    "clinic_name": "Teban Family Clinic",
+    "doctors": [
+      "Dr Sng Wei Rong Joshua"
+    ],
+    "address": "38 Teban Gardens Road, #01-316/317, Singapore 600038",
+    "contacts": [
+      "89979788"
+    ],
+    "contact_primary": "89979788",
+    "contact_notes": [],
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Teban+Family+Clinic%2C+38+Teban+Gardens+Road%2C+%2301-316%2F317%2C+Singapore+600038",
+    "operating_hours_text": [
+      "Mon - Thurs: 8:00am - 1:00pm 2:00pm - 5:00pm 6:00pm - 9:00pm",
+      "Fri: 8:00am - 1:00pm 2:00pm - 5:00pm",
+      "Sat & Sun: 8:00am - 1:00pm",
+      "Closed on PH"
+    ],
+    "schedule": {
+      "days": [
+        {
+          "day": "Mon",
+          "time_blocks": [
+            {
+              "start": "08:00",
+              "end": "13:00",
+              "start_minutes": 480,
+              "end_minutes": 780,
+              "overnight": false,
+              "display": "8:00am - 1:00pm"
+            },
+            {
+              "start": "14:00",
+              "end": "17:00",
+              "start_minutes": 840,
+              "end_minutes": 1020,
+              "overnight": false,
+              "display": "2:00pm - 5:00pm"
+            },
+            {
+              "start": "18:00",
+              "end": "21:00",
+              "start_minutes": 1080,
+              "end_minutes": 1260,
+              "overnight": false,
+              "display": "6:00pm - 9:00pm"
+            }
+          ],
+          "notes": [],
+          "is_closed": false
+        },
+        {
+          "day": "Tues",
+          "time_blocks": [
+            {
+              "start": "08:00",
+              "end": "13:00",
+              "start_minutes": 480,
+              "end_minutes": 780,
+              "overnight": false,
+              "display": "8:00am - 1:00pm"
+            },
+            {
+              "start": "14:00",
+              "end": "17:00",
+              "start_minutes": 840,
+              "end_minutes": 1020,
+              "overnight": false,
+              "display": "2:00pm - 5:00pm"
+            },
+            {
+              "start": "18:00",
+              "end": "21:00",
+              "start_minutes": 1080,
+              "end_minutes": 1260,
+              "overnight": false,
+              "display": "6:00pm - 9:00pm"
+            }
+          ],
+          "notes": [],
+          "is_closed": false
+        },
+        {
+          "day": "Wed",
+          "time_blocks": [
+            {
+              "start": "08:00",
+              "end": "13:00",
+              "start_minutes": 480,
+              "end_minutes": 780,
+              "overnight": false,
+              "display": "8:00am - 1:00pm"
+            },
+            {
+              "start": "14:00",
+              "end": "17:00",
+              "start_minutes": 840,
+              "end_minutes": 1020,
+              "overnight": false,
+              "display": "2:00pm - 5:00pm"
+            },
+            {
+              "start": "18:00",
+              "end": "21:00",
+              "start_minutes": 1080,
+              "end_minutes": 1260,
+              "overnight": false,
+              "display": "6:00pm - 9:00pm"
+            }
+          ],
+          "notes": [],
+          "is_closed": false
+        },
+        {
+          "day": "Thurs",
+          "time_blocks": [
+            {
+              "start": "08:00",
+              "end": "13:00",
+              "start_minutes": 480,
+              "end_minutes": 780,
+              "overnight": false,
+              "display": "8:00am - 1:00pm"
+            },
+            {
+              "start": "14:00",
+              "end": "17:00",
+              "start_minutes": 840,
+              "end_minutes": 1020,
+              "overnight": false,
+              "display": "2:00pm - 5:00pm"
+            },
+            {
+              "start": "18:00",
+              "end": "21:00",
+              "start_minutes": 1080,
+              "end_minutes": 1260,
+              "overnight": false,
+              "display": "6:00pm - 9:00pm"
+            }
+          ],
+          "notes": [],
+          "is_closed": false
+        },
+        {
+          "day": "Fri",
+          "time_blocks": [
+            {
+              "start": "08:00",
+              "end": "13:00",
+              "start_minutes": 480,
+              "end_minutes": 780,
+              "overnight": false,
+              "display": "8:00am - 1:00pm"
+            },
+            {
+              "start": "14:00",
+              "end": "17:00",
+              "start_minutes": 840,
+              "end_minutes": 1020,
+              "overnight": false,
+              "display": "2:00pm - 5:00pm"
+            }
+          ],
+          "notes": [],
+          "is_closed": false
+        },
+        {
+          "day": "Sat",
+          "time_blocks": [
+            {
+              "start": "08:00",
+              "end": "13:00",
+              "start_minutes": 480,
+              "end_minutes": 780,
+              "overnight": false,
+              "display": "8:00am - 1:00pm"
+            }
+          ],
+          "notes": [],
+          "is_closed": false
+        },
+        {
+          "day": "Sun",
+          "time_blocks": [
+            {
+              "start": "08:00",
+              "end": "13:00",
+              "start_minutes": 480,
+              "end_minutes": 780,
+              "overnight": false,
+              "display": "8:00am - 1:00pm"
+            }
+          ],
+          "notes": [],
+          "is_closed": false
         },
         {
           "day": "PH",
@@ -46588,7 +46798,7 @@
   },
   {
     "location": "Kallang",
-    "clinic_name": "71 Medihealth Clinic & Surgery",
+    "clinic_name": "Medihealth 71 Clinic & Surgery",
     "doctors": [
       "Dr Tan Just Sen",
       "Dr Lincoln Chu Mesina"
@@ -46599,7 +46809,7 @@
     ],
     "contact_primary": "62897088",
     "contact_notes": [],
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=71+Medihealth+Clinic+%26+Surgery%2C+Kallang+Bahru%2C+%2301-529G%2C+Singapore+330071",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Medihealth+71+Clinic+%26+Surgery%2C+Kallang+Bahru%2C+%2301-529G%2C+Singapore+330071",
     "operating_hours_text": [
       "Mon - Sun: 8:00am - 8:00pm",
       "PH: 8:00am - 8:00pm"
@@ -47098,7 +47308,8 @@
     "location": "Kent Ridge",
     "clinic_name": "Normanton 63 Medical Clinic (Normanton Park) Pte Ltd",
     "doctors": [
-      "Dr Zhao Runfeng"
+      "Dr Zhao Runfeng Kwok Yew",
+      "Dr Jonathan Jeyan Tye"
     ],
     "address": "Normanton Park, #01-87, Singapore 117287",
     "contacts": [
@@ -47259,7 +47470,7 @@
   },
   {
     "location": "Kent Ridge",
-    "clinic_name": "OneCare Clinic 1B (Kent Ridge)",
+    "clinic_name": "HMI OneCare 1B Clinic (Kent Ridge)",
     "doctors": [
       "Dr Xue Mengchen"
     ],
@@ -47269,7 +47480,7 @@
     ],
     "contact_primary": "64202775",
     "contact_notes": [],
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=OneCare+Clinic+1B+%28Kent+Ridge%29%2C+Science+Park+Drive%2C+%2301-36%2C+Geneo%2C+Singapore+119315",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=HMI+OneCare+1B+Clinic+%28Kent+Ridge%29%2C+Science+Park+Drive%2C+%2301-36%2C+Geneo%2C+Singapore+119315",
     "operating_hours_text": [
       "Mon - Fri: 8:30am - 5:30pm",
       "Sat: 8:30am - 12:30pm",
@@ -53563,149 +53774,6 @@
     }
   },
   {
-    "location": "Novena",
-    "clinic_name": "24-Hr Family Clinic, Thomson Medical Centre",
-    "doctors": [
-      "Dr Abdul Kadir Abdul Bashir"
-    ],
-    "address": "339 Thomson Road, Singapore 307677",
-    "contacts": [
-      "63508812"
-    ],
-    "contact_primary": "63508812",
-    "contact_notes": [],
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=24-Hr+Family+Clinic%2C+Thomson+Medical+Centre%2C+339+Thomson+Road%2C+Singapore+307677",
-    "operating_hours_text": [
-      "Mon- Sun: 12:00am - 12:00am",
-      "PH: 12:00am - 12:00am"
-    ],
-    "schedule": {
-      "days": [
-        {
-          "day": "Mon",
-          "time_blocks": [
-            {
-              "start": "00:00",
-              "end": "00:00",
-              "start_minutes": 0,
-              "end_minutes": 0,
-              "overnight": true,
-              "display": "12:00am - 12:00am"
-            }
-          ],
-          "notes": [],
-          "is_closed": false
-        },
-        {
-          "day": "Tues",
-          "time_blocks": [
-            {
-              "start": "00:00",
-              "end": "00:00",
-              "start_minutes": 0,
-              "end_minutes": 0,
-              "overnight": true,
-              "display": "12:00am - 12:00am"
-            }
-          ],
-          "notes": [],
-          "is_closed": false
-        },
-        {
-          "day": "Wed",
-          "time_blocks": [
-            {
-              "start": "00:00",
-              "end": "00:00",
-              "start_minutes": 0,
-              "end_minutes": 0,
-              "overnight": true,
-              "display": "12:00am - 12:00am"
-            }
-          ],
-          "notes": [],
-          "is_closed": false
-        },
-        {
-          "day": "Thurs",
-          "time_blocks": [
-            {
-              "start": "00:00",
-              "end": "00:00",
-              "start_minutes": 0,
-              "end_minutes": 0,
-              "overnight": true,
-              "display": "12:00am - 12:00am"
-            }
-          ],
-          "notes": [],
-          "is_closed": false
-        },
-        {
-          "day": "Fri",
-          "time_blocks": [
-            {
-              "start": "00:00",
-              "end": "00:00",
-              "start_minutes": 0,
-              "end_minutes": 0,
-              "overnight": true,
-              "display": "12:00am - 12:00am"
-            }
-          ],
-          "notes": [],
-          "is_closed": false
-        },
-        {
-          "day": "Sat",
-          "time_blocks": [
-            {
-              "start": "00:00",
-              "end": "00:00",
-              "start_minutes": 0,
-              "end_minutes": 0,
-              "overnight": true,
-              "display": "12:00am - 12:00am"
-            }
-          ],
-          "notes": [],
-          "is_closed": false
-        },
-        {
-          "day": "Sun",
-          "time_blocks": [
-            {
-              "start": "00:00",
-              "end": "00:00",
-              "start_minutes": 0,
-              "end_minutes": 0,
-              "overnight": true,
-              "display": "12:00am - 12:00am"
-            }
-          ],
-          "notes": [],
-          "is_closed": false
-        },
-        {
-          "day": "PH",
-          "time_blocks": [
-            {
-              "start": "00:00",
-              "end": "00:00",
-              "start_minutes": 0,
-              "end_minutes": 0,
-              "overnight": true,
-              "display": "12:00am - 12:00am"
-            }
-          ],
-          "notes": [],
-          "is_closed": false
-        }
-      ],
-      "general_notes": []
-    }
-  },
-  {
     "location": "One-north",
     "clinic_name": "Carelite Medical 1 Clinic (Dover Medical Centre)",
     "doctors": [
@@ -54428,136 +54496,6 @@
     }
   },
   {
-    "location": "Orchard",
-    "clinic_name": "MSC Clinic 1",
-    "doctors": [
-      "Dr Chin Yi Yao Brendan"
-    ],
-    "address": "Orchard Boulevard, #12-03, Camden Medical Centre, Singapore 248649",
-    "contacts": [
-      "63359146"
-    ],
-    "contact_primary": "63359146",
-    "contact_notes": [],
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=MSC+Clinic+1%2C+Orchard+Boulevard%2C+%2312-03%2C+Camden+Medical+Centre%2C+Singapore+248649",
-    "operating_hours_text": [
-      "Mon - Fri: 9:30am - 6:00pm",
-      "Sat: 9:30am - 4:00pm",
-      "Closed on Sun & PH"
-    ],
-    "schedule": {
-      "days": [
-        {
-          "day": "Mon",
-          "time_blocks": [
-            {
-              "start": "09:30",
-              "end": "18:00",
-              "start_minutes": 570,
-              "end_minutes": 1080,
-              "overnight": false,
-              "display": "9:30am - 6:00pm"
-            }
-          ],
-          "notes": [],
-          "is_closed": false
-        },
-        {
-          "day": "Tues",
-          "time_blocks": [
-            {
-              "start": "09:30",
-              "end": "18:00",
-              "start_minutes": 570,
-              "end_minutes": 1080,
-              "overnight": false,
-              "display": "9:30am - 6:00pm"
-            }
-          ],
-          "notes": [],
-          "is_closed": false
-        },
-        {
-          "day": "Wed",
-          "time_blocks": [
-            {
-              "start": "09:30",
-              "end": "18:00",
-              "start_minutes": 570,
-              "end_minutes": 1080,
-              "overnight": false,
-              "display": "9:30am - 6:00pm"
-            }
-          ],
-          "notes": [],
-          "is_closed": false
-        },
-        {
-          "day": "Thurs",
-          "time_blocks": [
-            {
-              "start": "09:30",
-              "end": "18:00",
-              "start_minutes": 570,
-              "end_minutes": 1080,
-              "overnight": false,
-              "display": "9:30am - 6:00pm"
-            }
-          ],
-          "notes": [],
-          "is_closed": false
-        },
-        {
-          "day": "Fri",
-          "time_blocks": [
-            {
-              "start": "09:30",
-              "end": "18:00",
-              "start_minutes": 570,
-              "end_minutes": 1080,
-              "overnight": false,
-              "display": "9:30am - 6:00pm"
-            }
-          ],
-          "notes": [],
-          "is_closed": false
-        },
-        {
-          "day": "Sat",
-          "time_blocks": [
-            {
-              "start": "09:30",
-              "end": "16:00",
-              "start_minutes": 570,
-              "end_minutes": 960,
-              "overnight": false,
-              "display": "9:30am - 4:00pm"
-            }
-          ],
-          "notes": [],
-          "is_closed": false
-        },
-        {
-          "day": "Sun",
-          "time_blocks": [],
-          "notes": [
-            "Closed"
-          ],
-          "is_closed": true
-        },
-        {
-          "day": "PH",
-          "time_blocks": [],
-          "notes": [
-            "Closed"
-          ],
-          "is_closed": true
-        }
-      ],
-      "general_notes": []
-    }
-  },
-  {
     "location": "Pasir Ris",
     "clinic_name": "BCH Clinic @ 21 Pasir Ris",
     "doctors": [
@@ -54908,25 +54846,30 @@
   },
   {
     "location": "Pasir Ris",
-    "clinic_name": "Caring Medical Clinic",
+    "clinic_name": "Caring Medical Clinic Clinic10",
     "doctors": [
       "Dr Lee Jing Kun",
       "Dr Gan Wei Chun",
-      "Dr Lim Wan Ting"
+      "Dr Lim Wan Ting Lorraine",
+      "Dr Quek Genevieve"
     ],
-    "address": "735 Pasir Ris Street 72, West Plaza, #02-328, Singapore 510735",
+    "address": "735 Pasir Ris Street 72, West Plaza, #02-328, Singapore 510735, 644 Pasir Ris Drive 10, #01-20, Singapore 510644",
     "contacts": [
-      "60380228"
+      "60380228",
+      "65825123"
     ],
     "contact_primary": "60380228",
     "contact_notes": [],
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Caring+Medical+Clinic%2C+735+Pasir+Ris+Street+72%2C+West+Plaza%2C+%2302-328%2C+Singapore+510735",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Caring+Medical+Clinic+Clinic10%2C+735+Pasir+Ris+Street+72%2C+West+Plaza%2C+%2302-328%2C+Singapore+510735%2C+644+Pasir+Ris+Drive+10%2C+%2301-20%2C+Singapore+510644",
     "operating_hours_text": [
       "Mon: 8:30am - 2:00pm 3:00pm - 9:00pm",
       "Tues - Fri: 8:30am - 2:00pm 6:00pm - 9:00pm",
       "Sat: 8:30am - 12:30pm",
       "Sun: 8:30am - 2:00pm 6:00pm - 9:00pm",
-      "Closed on PH"
+      "Closed on PH",
+      "Mon - Fri: 8:30am - 4:15pm",
+      "Sun: 9:00am - 12:00pm",
+      "Closed on Sat & PH"
     ],
     "schedule": {
       "days": [
@@ -54948,6 +54891,14 @@
               "end_minutes": 1260,
               "overnight": false,
               "display": "3:00pm - 9:00pm"
+            },
+            {
+              "start": "08:30",
+              "end": "16:15",
+              "start_minutes": 510,
+              "end_minutes": 975,
+              "overnight": false,
+              "display": "8:30am - 4:15pm"
             }
           ],
           "notes": [],
@@ -54971,6 +54922,14 @@
               "end_minutes": 1260,
               "overnight": false,
               "display": "6:00pm - 9:00pm"
+            },
+            {
+              "start": "08:30",
+              "end": "16:15",
+              "start_minutes": 510,
+              "end_minutes": 975,
+              "overnight": false,
+              "display": "8:30am - 4:15pm"
             }
           ],
           "notes": [],
@@ -54994,6 +54953,14 @@
               "end_minutes": 1260,
               "overnight": false,
               "display": "6:00pm - 9:00pm"
+            },
+            {
+              "start": "08:30",
+              "end": "16:15",
+              "start_minutes": 510,
+              "end_minutes": 975,
+              "overnight": false,
+              "display": "8:30am - 4:15pm"
             }
           ],
           "notes": [],
@@ -55017,6 +54984,14 @@
               "end_minutes": 1260,
               "overnight": false,
               "display": "6:00pm - 9:00pm"
+            },
+            {
+              "start": "08:30",
+              "end": "16:15",
+              "start_minutes": 510,
+              "end_minutes": 975,
+              "overnight": false,
+              "display": "8:30am - 4:15pm"
             }
           ],
           "notes": [],
@@ -55040,6 +55015,14 @@
               "end_minutes": 1260,
               "overnight": false,
               "display": "6:00pm - 9:00pm"
+            },
+            {
+              "start": "08:30",
+              "end": "16:15",
+              "start_minutes": 510,
+              "end_minutes": 975,
+              "overnight": false,
+              "display": "8:30am - 4:15pm"
             }
           ],
           "notes": [],
@@ -55057,7 +55040,9 @@
               "display": "8:30am - 12:30pm"
             }
           ],
-          "notes": [],
+          "notes": [
+            "Closed"
+          ],
           "is_closed": false
         },
         {
@@ -55078,129 +55063,7 @@
               "end_minutes": 1260,
               "overnight": false,
               "display": "6:00pm - 9:00pm"
-            }
-          ],
-          "notes": [],
-          "is_closed": false
-        },
-        {
-          "day": "PH",
-          "time_blocks": [],
-          "notes": [
-            "Closed"
-          ],
-          "is_closed": true
-        }
-      ],
-      "general_notes": []
-    }
-  },
-  {
-    "location": "Pasir Ris",
-    "clinic_name": "Clinic10",
-    "doctors": [
-      "Dr Quek Genevieve Lorraine"
-    ],
-    "address": "644 Pasir Ris Drive 10, #01-20, Singapore 510644",
-    "contacts": [
-      "65825123"
-    ],
-    "contact_primary": "65825123",
-    "contact_notes": [],
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Clinic10%2C+644+Pasir+Ris+Drive+10%2C+%2301-20%2C+Singapore+510644",
-    "operating_hours_text": [
-      "Mon - Fri: 8:30am - 4:15pm",
-      "Sun: 9:00am - 12:00pm",
-      "Closed on Sat & PH"
-    ],
-    "schedule": {
-      "days": [
-        {
-          "day": "Mon",
-          "time_blocks": [
-            {
-              "start": "08:30",
-              "end": "16:15",
-              "start_minutes": 510,
-              "end_minutes": 975,
-              "overnight": false,
-              "display": "8:30am - 4:15pm"
-            }
-          ],
-          "notes": [],
-          "is_closed": false
-        },
-        {
-          "day": "Tues",
-          "time_blocks": [
-            {
-              "start": "08:30",
-              "end": "16:15",
-              "start_minutes": 510,
-              "end_minutes": 975,
-              "overnight": false,
-              "display": "8:30am - 4:15pm"
-            }
-          ],
-          "notes": [],
-          "is_closed": false
-        },
-        {
-          "day": "Wed",
-          "time_blocks": [
-            {
-              "start": "08:30",
-              "end": "16:15",
-              "start_minutes": 510,
-              "end_minutes": 975,
-              "overnight": false,
-              "display": "8:30am - 4:15pm"
-            }
-          ],
-          "notes": [],
-          "is_closed": false
-        },
-        {
-          "day": "Thurs",
-          "time_blocks": [
-            {
-              "start": "08:30",
-              "end": "16:15",
-              "start_minutes": 510,
-              "end_minutes": 975,
-              "overnight": false,
-              "display": "8:30am - 4:15pm"
-            }
-          ],
-          "notes": [],
-          "is_closed": false
-        },
-        {
-          "day": "Fri",
-          "time_blocks": [
-            {
-              "start": "08:30",
-              "end": "16:15",
-              "start_minutes": 510,
-              "end_minutes": 975,
-              "overnight": false,
-              "display": "8:30am - 4:15pm"
-            }
-          ],
-          "notes": [],
-          "is_closed": false
-        },
-        {
-          "day": "Sat",
-          "time_blocks": [],
-          "notes": [
-            "Closed"
-          ],
-          "is_closed": true
-        },
-        {
-          "day": "Sun",
-          "time_blocks": [
+            },
             {
               "start": "09:00",
               "end": "12:00",
@@ -58767,7 +58630,7 @@
   },
   {
     "location": "Punggol",
-    "clinic_name": "OneCare Clinic (Punggol Plaza)",
+    "clinic_name": "HMI OneCare Clinic (Punggol Plaza)",
     "doctors": [
       "Dr Lim Zheyuan Daniel"
     ],
@@ -58777,7 +58640,7 @@
     ],
     "contact_primary": "69043511",
     "contact_notes": [],
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=OneCare+Clinic+%28Punggol+Plaza%29%2C+168+Punggol+Field%2C+%2302-09A%2C+Punggol+Plaza%2C+Singapore+820168",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=HMI+OneCare+Clinic+%28Punggol+Plaza%29%2C+168+Punggol+Field%2C+%2302-09A%2C+Punggol+Plaza%2C+Singapore+820168",
     "operating_hours_text": [
       "Mon - Fri: 8:00am - 3:00pm 5:00pm - 9:30pm",
       "Sat & Sun: 8:00am - 1:00pm 6:00pm - 9:30pm",
@@ -58960,7 +58823,7 @@
   },
   {
     "location": "Punggol",
-    "clinic_name": "OneCare Clinic (Punggol Sumang)",
+    "clinic_name": "HMI OneCare Clinic (Punggol Sumang)",
     "doctors": [
       "Dr Lim Zheyuan Daniel"
     ],
@@ -58970,7 +58833,7 @@
     ],
     "contact_primary": "65133092",
     "contact_notes": [],
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=OneCare+Clinic+%28Punggol+Sumang%29%2C+218+Sumang+Walk%2C+%2301-05%2C+Singapore+820218",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=HMI+OneCare+Clinic+%28Punggol+Sumang%29%2C+218+Sumang+Walk%2C+%2301-05%2C+Singapore+820218",
     "operating_hours_text": [
       "Mon - Fri: 8:00am - 2:00pm 6:00pm - 9:00pm",
       "Sat & Sun: 8:00am - 12:00pm",
@@ -59137,7 +59000,7 @@
   },
   {
     "location": "Punggol",
-    "clinic_name": "OneCare Clinic (Punggol Coast MRT)",
+    "clinic_name": "HMI OneCare Clinic (Punggol Coast MRT)",
     "doctors": [
       "Dr Foo Hui Jun"
     ],
@@ -59147,7 +59010,7 @@
     ],
     "contact_primary": "64202571",
     "contact_notes": [],
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=OneCare+Clinic+%28Punggol+Coast+MRT%29%2C+101+New+Punggol+Road%2C+%23B1-01%2C+Punggol+Coast+MRT%2C+Singapore+828604",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=HMI+OneCare+Clinic+%28Punggol+Coast+MRT%29%2C+101+New+Punggol+Road%2C+%23B1-01%2C+Punggol+Coast+MRT%2C+Singapore+828604",
     "operating_hours_text": [
       "Mon - Thurs: 8:00am - 2:00pm 5:30pm - 9:00pm",
       "Fri: 8:00am - 2:00pm",
@@ -59309,10 +59172,9 @@
     "location": "Punggol",
     "clinic_name": "OneDoctors 83 Family Clinic (Punggol)",
     "doctors": [
-      "Dr Cathryn Cai",
       "Dr Soh Wah Ngee",
-      "Dr Edwin Yeo",
-      "Dr Raymond Hong Ho Siang"
+      "Dr Edwin Yeo Ho Siang",
+      "Dr Raymond Hong"
     ],
     "address": "Punggol Central, #02-17, Waterway Point, Singapore 828761",
     "contacts": [
@@ -61830,8 +61692,7 @@
     "doctors": [
       "Dr Shannon Ching",
       "Dr Loo Xiang Ling Edith",
-      "Dr Kuan Poh Kah",
-      "Dr Keith Yong"
+      "Dr Kuan Poh Kah"
     ],
     "address": "158 Mei Ling Street, #01-92, Singapore 140158",
     "contacts": [
@@ -62352,8 +62213,8 @@
     "contact_notes": [],
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pinnacle+Medical+Centre+%28Raffles+Place%29%2C+22+Malacca+Street%2C+%2313-03+RB%2C+Capital+Building%2C+Singapore+048980",
     "operating_hours_text": [
-      "Mon - Fri: 8:30am - 1:00pm 2:00pm - 6:00pm",
-      "Closed on Sat, Sun & PH (WhatsApp Only)"
+      "Mon - Fri: 8:30am - 1:00pm 2:00pm - 6:00pm (WhatsApp",
+      "Closed on Sat, Sun & PH Only)"
     ],
     "schedule": {
       "days": [
@@ -62377,7 +62238,9 @@
               "display": "2:00pm - 6:00pm"
             }
           ],
-          "notes": [],
+          "notes": [
+            "(WhatsApp"
+          ],
           "is_closed": false
         },
         {
@@ -62400,7 +62263,9 @@
               "display": "2:00pm - 6:00pm"
             }
           ],
-          "notes": [],
+          "notes": [
+            "(WhatsApp"
+          ],
           "is_closed": false
         },
         {
@@ -62423,7 +62288,9 @@
               "display": "2:00pm - 6:00pm"
             }
           ],
-          "notes": [],
+          "notes": [
+            "(WhatsApp"
+          ],
           "is_closed": false
         },
         {
@@ -62446,7 +62313,9 @@
               "display": "2:00pm - 6:00pm"
             }
           ],
-          "notes": [],
+          "notes": [
+            "(WhatsApp"
+          ],
           "is_closed": false
         },
         {
@@ -62469,7 +62338,9 @@
               "display": "2:00pm - 6:00pm"
             }
           ],
-          "notes": [],
+          "notes": [
+            "(WhatsApp"
+          ],
           "is_closed": false
         },
         {
@@ -63703,9 +63574,9 @@
   },
   {
     "location": "Sembawang",
-    "clinic_name": "OneCare Clinic (Canberra)",
+    "clinic_name": "HMI OneCare Clinic (Canberra)",
     "doctors": [
-      "Dr Muhammad Mirza Syafiq Bin Rahmad Sims",
+      "Dr Muhammad Mirza Syafiq Bin Rahmad Sim",
       "Dr Helen Thong Yen"
     ],
     "address": "105 Canberra Street, #01-09, Singapore 750105",
@@ -63714,7 +63585,7 @@
     ],
     "contact_primary": "62513778",
     "contact_notes": [],
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=OneCare+Clinic+%28Canberra%29%2C+105+Canberra+Street%2C+%2301-09%2C+Singapore+750105",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=HMI+OneCare+Clinic+%28Canberra%29%2C+105+Canberra+Street%2C+%2301-09%2C+Singapore+750105",
     "operating_hours_text": [
       "Mon - Fri: 8:00am - 2:00pm 5:00pm - 9:00pm",
       "Sat: 8:00am - 12:00pm",
@@ -67560,7 +67431,7 @@
   },
   {
     "location": "Sengkang",
-    "clinic_name": "OneCare Clinic (Fernvale)",
+    "clinic_name": "HMI OneCare Clinic (Fernvale)",
     "doctors": [
       "Dr Muhammad Mirza Syafiq Bin Rahmad"
     ],
@@ -67570,7 +67441,7 @@
     ],
     "contact_primary": "69709302",
     "contact_notes": [],
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=OneCare+Clinic+%28Fernvale%29%2C+417+Fernvale+Link%2C+%2301-10%2C+Singapore+790417",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=HMI+OneCare+Clinic+%28Fernvale%29%2C+417+Fernvale+Link%2C+%2301-10%2C+Singapore+790417",
     "operating_hours_text": [
       "Mon - Fri: 8:00am - 3:00pm 5:30pm - 9:30pm",
       "Sat: 8:00am - 1:00pm",
@@ -67932,24 +67803,19 @@
   },
   {
     "location": "Sengkang",
-    "clinic_name": "Pinnacle Family Clinic (Sengkang)",
+    "clinic_name": "Pinnacle Family",
     "doctors": [
-      "Dr Yeam Cheng Teng",
-      "Dr Soon Wei Wen"
+      "Dr Yeam Cheng Teng"
     ],
-    "address": "170A Sengkang East, Drive, #01-06, Singapore 541170",
+    "address": "170A Sengkang East",
     "contacts": [
-      "69700587",
-      "97862189"
+      "69700587"
     ],
     "contact_primary": "69700587",
     "contact_notes": [],
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pinnacle+Family+Clinic+%28Sengkang%29%2C+170A+Sengkang+East%2C+Drive%2C+%2301-06%2C+Singapore+541170",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pinnacle+Family%2C+170A+Sengkang+East",
     "operating_hours_text": [
-      "Mon: 8:00am - 1:00pm 2:00pm - 5:00pm 6:00pm - 9:00pm (WhatsApp Tues - Thurs: 8:00am - 1:00pm Only) 2:00pm - 4:30pm 6:00pm - 9:00pm",
-      "Fri: 8:00am - 1:00pm 2:00pm - 4:30pm",
-      "Sat & Sun: 9:00am - 1:00pm",
-      "Closed on PH"
+      "Mon: 8:00am - 1:00pm"
     ],
     "schedule": {
       "days": [
@@ -67963,23 +67829,40 @@
               "end_minutes": 780,
               "overnight": false,
               "display": "8:00am - 1:00pm"
-            },
-            {
-              "start": "14:00",
-              "end": "17:00",
-              "start_minutes": 840,
-              "end_minutes": 1020,
-              "overnight": false,
-              "display": "2:00pm - 5:00pm"
-            },
-            {
-              "start": "18:00",
-              "end": "21:00",
-              "start_minutes": 1080,
-              "end_minutes": 1260,
-              "overnight": false,
-              "display": "6:00pm - 9:00pm"
-            },
+            }
+          ],
+          "notes": [],
+          "is_closed": false
+        }
+      ],
+      "general_notes": []
+    }
+  },
+  {
+    "location": "Sengkang",
+    "clinic_name": "Clinic (Sengkang)",
+    "doctors": [
+      "Dr Soon Wei Wen"
+    ],
+    "address": "Drive, #01-06, Singapore 541170",
+    "contacts": [
+      "97862189"
+    ],
+    "contact_primary": "97862189",
+    "contact_notes": [],
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Clinic+%28Sengkang%29%2C+Drive%2C+%2301-06%2C+Singapore+541170",
+    "operating_hours_text": [
+      "2:00pm - 5:00pm (WhatsApp 6:00pm - 9:00pm Only)",
+      "Tues - Thurs: 8:00am - 1:00pm 2:00pm - 4:30pm 6:00pm - 9:00pm",
+      "Fri: 8:00am - 1:00pm 2:00pm - 4:30pm",
+      "Sat & Sun: 9:00am - 1:00pm",
+      "Closed on PH"
+    ],
+    "schedule": {
+      "days": [
+        {
+          "day": "Tues",
+          "time_blocks": [
             {
               "start": "08:00",
               "end": "13:00",
@@ -68005,9 +67888,69 @@
               "display": "6:00pm - 9:00pm"
             }
           ],
-          "notes": [
-            "(WhatsApp Tues - Thurs: Only)"
+          "notes": [],
+          "is_closed": false
+        },
+        {
+          "day": "Wed",
+          "time_blocks": [
+            {
+              "start": "08:00",
+              "end": "13:00",
+              "start_minutes": 480,
+              "end_minutes": 780,
+              "overnight": false,
+              "display": "8:00am - 1:00pm"
+            },
+            {
+              "start": "14:00",
+              "end": "16:30",
+              "start_minutes": 840,
+              "end_minutes": 990,
+              "overnight": false,
+              "display": "2:00pm - 4:30pm"
+            },
+            {
+              "start": "18:00",
+              "end": "21:00",
+              "start_minutes": 1080,
+              "end_minutes": 1260,
+              "overnight": false,
+              "display": "6:00pm - 9:00pm"
+            }
           ],
+          "notes": [],
+          "is_closed": false
+        },
+        {
+          "day": "Thurs",
+          "time_blocks": [
+            {
+              "start": "08:00",
+              "end": "13:00",
+              "start_minutes": 480,
+              "end_minutes": 780,
+              "overnight": false,
+              "display": "8:00am - 1:00pm"
+            },
+            {
+              "start": "14:00",
+              "end": "16:30",
+              "start_minutes": 840,
+              "end_minutes": 990,
+              "overnight": false,
+              "display": "2:00pm - 4:30pm"
+            },
+            {
+              "start": "18:00",
+              "end": "21:00",
+              "start_minutes": 1080,
+              "end_minutes": 1260,
+              "overnight": false,
+              "display": "6:00pm - 9:00pm"
+            }
+          ],
+          "notes": [],
           "is_closed": false
         },
         {
@@ -68072,7 +68015,9 @@
           "is_closed": true
         }
       ],
-      "general_notes": []
+      "general_notes": [
+        "2:00pm - 5:00pm (WhatsApp 6:00pm - 9:00pm Only)"
+      ]
     }
   },
   {
@@ -69889,7 +69834,7 @@
     "contact_notes": [],
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Dr%2B+Medical+%26+Paincare+Kovan%2C+988+Upper+Serangoon%2C+Road%2C+%2301-07%2C+Stars+of+Kovan%2C+Singapore+534733",
     "operating_hours_text": [
-      "Mon - Fri: 8:30am - 2:30pm 6:00pm - 10:00pm (WhatsApp Sat & Sun: 8:30am - 12:30pm Only) *Clinic’s last registration is 15 minutes before closing time.",
+      "Mon - Fri: 8:30am - 2:30pm 6:00pm - 10:00pm (WhatsApp Only) Sat & Sun: 8:30am - 12:30pm *Clinic’s last registration is 15 minutes before closing time.",
       "Closed on PH"
     ],
     "schedule": {
@@ -69923,7 +69868,7 @@
             }
           ],
           "notes": [
-            "(WhatsApp Sat & Sun: Only) *Clinic’s last registration is 15 minutes before closing time."
+            "(WhatsApp Only) Sat & Sun: *Clinic’s last registration is 15 minutes before closing time."
           ],
           "is_closed": false
         },
@@ -69956,7 +69901,7 @@
             }
           ],
           "notes": [
-            "(WhatsApp Sat & Sun: Only) *Clinic’s last registration is 15 minutes before closing time."
+            "(WhatsApp Only) Sat & Sun: *Clinic’s last registration is 15 minutes before closing time."
           ],
           "is_closed": false
         },
@@ -69989,7 +69934,7 @@
             }
           ],
           "notes": [
-            "(WhatsApp Sat & Sun: Only) *Clinic’s last registration is 15 minutes before closing time."
+            "(WhatsApp Only) Sat & Sun: *Clinic’s last registration is 15 minutes before closing time."
           ],
           "is_closed": false
         },
@@ -70022,7 +69967,7 @@
             }
           ],
           "notes": [
-            "(WhatsApp Sat & Sun: Only) *Clinic’s last registration is 15 minutes before closing time."
+            "(WhatsApp Only) Sat & Sun: *Clinic’s last registration is 15 minutes before closing time."
           ],
           "is_closed": false
         },
@@ -70055,7 +70000,7 @@
             }
           ],
           "notes": [
-            "(WhatsApp Sat & Sun: Only) *Clinic’s last registration is 15 minutes before closing time."
+            "(WhatsApp Only) Sat & Sun: *Clinic’s last registration is 15 minutes before closing time."
           ],
           "is_closed": false
         },
@@ -70835,226 +70780,23 @@
   },
   {
     "location": "Serangoon",
-    "clinic_name": "Mediline Wei Min Clinic (Serangoon Gardens)",
+    "clinic_name": "Mediline Wei Min Clinic (Serangoon Gardens) Medivine Family Clinic",
     "doctors": [
-      "Dr Eugene Loke"
+      "Dr Eugene Loke Esther",
+      "Dr Lee Cui Wei,"
     ],
-    "address": "14 Kensington Park, Road, Singapore 557265",
+    "address": "14 Kensington Park, Road, Singapore 557265, 152 Serangoon North, Avenue 1, #01-346, Singapore 550152",
     "contacts": [
-      "62886029"
+      "62886029",
+      "89269733"
     ],
     "contact_primary": "62886029",
     "contact_notes": [],
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Mediline+Wei+Min+Clinic+%28Serangoon+Gardens%29%2C+14+Kensington+Park%2C+Road%2C+Singapore+557265",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Mediline+Wei+Min+Clinic+%28Serangoon+Gardens%29+Medivine+Family+Clinic%2C+14+Kensington+Park%2C+Road%2C+Singapore+557265%2C+152+Serangoon+North%2C+Avenue+1%2C+%2301-346%2C+Singapore+550152",
     "operating_hours_text": [
       "Mon - Thurs: 8:00am - 2.00pm 3:00pm - 7.00pm",
       "Fri - Sun: 8:00am - 2.00pm 3:00pm - 6.00pm",
-      "PH: 8:00am - 2.00pm 3:00pm - 6.00pm"
-    ],
-    "schedule": {
-      "days": [
-        {
-          "day": "Mon",
-          "time_blocks": [
-            {
-              "start": "08:00",
-              "end": "14:00",
-              "start_minutes": 480,
-              "end_minutes": 840,
-              "overnight": false,
-              "display": "8:00am - 2:00pm"
-            },
-            {
-              "start": "15:00",
-              "end": "19:00",
-              "start_minutes": 900,
-              "end_minutes": 1140,
-              "overnight": false,
-              "display": "3:00pm - 7:00pm"
-            }
-          ],
-          "notes": [],
-          "is_closed": false
-        },
-        {
-          "day": "Tues",
-          "time_blocks": [
-            {
-              "start": "08:00",
-              "end": "14:00",
-              "start_minutes": 480,
-              "end_minutes": 840,
-              "overnight": false,
-              "display": "8:00am - 2:00pm"
-            },
-            {
-              "start": "15:00",
-              "end": "19:00",
-              "start_minutes": 900,
-              "end_minutes": 1140,
-              "overnight": false,
-              "display": "3:00pm - 7:00pm"
-            }
-          ],
-          "notes": [],
-          "is_closed": false
-        },
-        {
-          "day": "Wed",
-          "time_blocks": [
-            {
-              "start": "08:00",
-              "end": "14:00",
-              "start_minutes": 480,
-              "end_minutes": 840,
-              "overnight": false,
-              "display": "8:00am - 2:00pm"
-            },
-            {
-              "start": "15:00",
-              "end": "19:00",
-              "start_minutes": 900,
-              "end_minutes": 1140,
-              "overnight": false,
-              "display": "3:00pm - 7:00pm"
-            }
-          ],
-          "notes": [],
-          "is_closed": false
-        },
-        {
-          "day": "Thurs",
-          "time_blocks": [
-            {
-              "start": "08:00",
-              "end": "14:00",
-              "start_minutes": 480,
-              "end_minutes": 840,
-              "overnight": false,
-              "display": "8:00am - 2:00pm"
-            },
-            {
-              "start": "15:00",
-              "end": "19:00",
-              "start_minutes": 900,
-              "end_minutes": 1140,
-              "overnight": false,
-              "display": "3:00pm - 7:00pm"
-            }
-          ],
-          "notes": [],
-          "is_closed": false
-        },
-        {
-          "day": "Fri",
-          "time_blocks": [
-            {
-              "start": "08:00",
-              "end": "14:00",
-              "start_minutes": 480,
-              "end_minutes": 840,
-              "overnight": false,
-              "display": "8:00am - 2:00pm"
-            },
-            {
-              "start": "15:00",
-              "end": "18:00",
-              "start_minutes": 900,
-              "end_minutes": 1080,
-              "overnight": false,
-              "display": "3:00pm - 6:00pm"
-            }
-          ],
-          "notes": [],
-          "is_closed": false
-        },
-        {
-          "day": "Sat",
-          "time_blocks": [
-            {
-              "start": "08:00",
-              "end": "14:00",
-              "start_minutes": 480,
-              "end_minutes": 840,
-              "overnight": false,
-              "display": "8:00am - 2:00pm"
-            },
-            {
-              "start": "15:00",
-              "end": "18:00",
-              "start_minutes": 900,
-              "end_minutes": 1080,
-              "overnight": false,
-              "display": "3:00pm - 6:00pm"
-            }
-          ],
-          "notes": [],
-          "is_closed": false
-        },
-        {
-          "day": "Sun",
-          "time_blocks": [
-            {
-              "start": "08:00",
-              "end": "14:00",
-              "start_minutes": 480,
-              "end_minutes": 840,
-              "overnight": false,
-              "display": "8:00am - 2:00pm"
-            },
-            {
-              "start": "15:00",
-              "end": "18:00",
-              "start_minutes": 900,
-              "end_minutes": 1080,
-              "overnight": false,
-              "display": "3:00pm - 6:00pm"
-            }
-          ],
-          "notes": [],
-          "is_closed": false
-        },
-        {
-          "day": "PH",
-          "time_blocks": [
-            {
-              "start": "08:00",
-              "end": "14:00",
-              "start_minutes": 480,
-              "end_minutes": 840,
-              "overnight": false,
-              "display": "8:00am - 2:00pm"
-            },
-            {
-              "start": "15:00",
-              "end": "18:00",
-              "start_minutes": 900,
-              "end_minutes": 1080,
-              "overnight": false,
-              "display": "3:00pm - 6:00pm"
-            }
-          ],
-          "notes": [],
-          "is_closed": false
-        }
-      ],
-      "general_notes": []
-    }
-  },
-  {
-    "location": "Serangoon",
-    "clinic_name": "Medivine Family Clinic",
-    "doctors": [
-      "Dr Lee Cui Wei, Esther"
-    ],
-    "address": "152 Serangoon North, Avenue 1, #01-346, Singapore 550152",
-    "contacts": [
-      "89269733"
-    ],
-    "contact_primary": "89269733",
-    "contact_notes": [],
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Medivine+Family+Clinic%2C+152+Serangoon+North%2C+Avenue+1%2C+%2301-346%2C+Singapore+550152",
-    "operating_hours_text": [
+      "PH: 8:00am - 2.00pm 3:00pm - 6.00pm",
       "Mon - Fri: 8:30am - 1.00pm 2:00pm - 4.30pm 7:00pm - 9.00pm",
       "Sat: 8:30am - 1.00pm",
       "Sun: 2:00pm - 4.00pm",
@@ -71066,6 +70808,22 @@
           "day": "Mon",
           "time_blocks": [
             {
+              "start": "08:00",
+              "end": "14:00",
+              "start_minutes": 480,
+              "end_minutes": 840,
+              "overnight": false,
+              "display": "8:00am - 2:00pm"
+            },
+            {
+              "start": "15:00",
+              "end": "19:00",
+              "start_minutes": 900,
+              "end_minutes": 1140,
+              "overnight": false,
+              "display": "3:00pm - 7:00pm"
+            },
+            {
               "start": "08:30",
               "end": "13:00",
               "start_minutes": 510,
@@ -71096,6 +70854,22 @@
         {
           "day": "Tues",
           "time_blocks": [
+            {
+              "start": "08:00",
+              "end": "14:00",
+              "start_minutes": 480,
+              "end_minutes": 840,
+              "overnight": false,
+              "display": "8:00am - 2:00pm"
+            },
+            {
+              "start": "15:00",
+              "end": "19:00",
+              "start_minutes": 900,
+              "end_minutes": 1140,
+              "overnight": false,
+              "display": "3:00pm - 7:00pm"
+            },
             {
               "start": "08:30",
               "end": "13:00",
@@ -71128,6 +70902,22 @@
           "day": "Wed",
           "time_blocks": [
             {
+              "start": "08:00",
+              "end": "14:00",
+              "start_minutes": 480,
+              "end_minutes": 840,
+              "overnight": false,
+              "display": "8:00am - 2:00pm"
+            },
+            {
+              "start": "15:00",
+              "end": "19:00",
+              "start_minutes": 900,
+              "end_minutes": 1140,
+              "overnight": false,
+              "display": "3:00pm - 7:00pm"
+            },
+            {
               "start": "08:30",
               "end": "13:00",
               "start_minutes": 510,
@@ -71158,6 +70948,22 @@
         {
           "day": "Thurs",
           "time_blocks": [
+            {
+              "start": "08:00",
+              "end": "14:00",
+              "start_minutes": 480,
+              "end_minutes": 840,
+              "overnight": false,
+              "display": "8:00am - 2:00pm"
+            },
+            {
+              "start": "15:00",
+              "end": "19:00",
+              "start_minutes": 900,
+              "end_minutes": 1140,
+              "overnight": false,
+              "display": "3:00pm - 7:00pm"
+            },
             {
               "start": "08:30",
               "end": "13:00",
@@ -71190,6 +70996,22 @@
           "day": "Fri",
           "time_blocks": [
             {
+              "start": "08:00",
+              "end": "14:00",
+              "start_minutes": 480,
+              "end_minutes": 840,
+              "overnight": false,
+              "display": "8:00am - 2:00pm"
+            },
+            {
+              "start": "15:00",
+              "end": "18:00",
+              "start_minutes": 900,
+              "end_minutes": 1080,
+              "overnight": false,
+              "display": "3:00pm - 6:00pm"
+            },
+            {
               "start": "08:30",
               "end": "13:00",
               "start_minutes": 510,
@@ -71221,6 +71043,22 @@
           "day": "Sat",
           "time_blocks": [
             {
+              "start": "08:00",
+              "end": "14:00",
+              "start_minutes": 480,
+              "end_minutes": 840,
+              "overnight": false,
+              "display": "8:00am - 2:00pm"
+            },
+            {
+              "start": "15:00",
+              "end": "18:00",
+              "start_minutes": 900,
+              "end_minutes": 1080,
+              "overnight": false,
+              "display": "3:00pm - 6:00pm"
+            },
+            {
               "start": "08:30",
               "end": "13:00",
               "start_minutes": 510,
@@ -71235,6 +71073,22 @@
         {
           "day": "Sun",
           "time_blocks": [
+            {
+              "start": "08:00",
+              "end": "14:00",
+              "start_minutes": 480,
+              "end_minutes": 840,
+              "overnight": false,
+              "display": "8:00am - 2:00pm"
+            },
+            {
+              "start": "15:00",
+              "end": "18:00",
+              "start_minutes": 900,
+              "end_minutes": 1080,
+              "overnight": false,
+              "display": "3:00pm - 6:00pm"
+            },
             {
               "start": "14:00",
               "end": "16:00",
@@ -71249,11 +71103,28 @@
         },
         {
           "day": "PH",
-          "time_blocks": [],
+          "time_blocks": [
+            {
+              "start": "08:00",
+              "end": "14:00",
+              "start_minutes": 480,
+              "end_minutes": 840,
+              "overnight": false,
+              "display": "8:00am - 2:00pm"
+            },
+            {
+              "start": "15:00",
+              "end": "18:00",
+              "start_minutes": 900,
+              "end_minutes": 1080,
+              "overnight": false,
+              "display": "3:00pm - 6:00pm"
+            }
+          ],
           "notes": [
             "Closed"
           ],
-          "is_closed": true
+          "is_closed": false
         }
       ],
       "general_notes": []
@@ -74500,22 +74371,19 @@
   },
   {
     "location": "Tanjong Pagar",
-    "clinic_name": "Beacon Medical Clinic Tanjong Pagar",
+    "clinic_name": "Beacon Medical",
     "doctors": [
-      "Dr Kong Huijia",
-      "Dr Loke Yvonne"
+      "Dr Kong Huijia"
     ],
-    "address": "7 Tanjong Pagar Plaza, #02-103, Singapore, 081007",
+    "address": "7 Tanjong Pagar Plaza",
     "contacts": [
-      "65922739",
-      "93697878"
+      "65922739"
     ],
     "contact_primary": "65922739",
     "contact_notes": [],
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Beacon+Medical+Clinic+Tanjong+Pagar%2C+7+Tanjong+Pagar+Plaza%2C+%2302-103%2C+Singapore%2C+081007",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Beacon+Medical%2C+7+Tanjong+Pagar+Plaza",
     "operating_hours_text": [
-      "Mon - Fri: 8:30am - 12:00pm 1:00pm - 5:00pm",
-      "Sat: 8:30am - 1:00pm (WhatsApp Closed on Sun & PH Only)"
+      "Mon - Fri: 8:30am - 12:00pm"
     ],
     "schedule": {
       "days": [
@@ -74529,14 +74397,6 @@
               "end_minutes": 720,
               "overnight": false,
               "display": "8:30am - 12:00pm"
-            },
-            {
-              "start": "13:00",
-              "end": "17:00",
-              "start_minutes": 780,
-              "end_minutes": 1020,
-              "overnight": false,
-              "display": "1:00pm - 5:00pm"
             }
           ],
           "notes": [],
@@ -74552,14 +74412,6 @@
               "end_minutes": 720,
               "overnight": false,
               "display": "8:30am - 12:00pm"
-            },
-            {
-              "start": "13:00",
-              "end": "17:00",
-              "start_minutes": 780,
-              "end_minutes": 1020,
-              "overnight": false,
-              "display": "1:00pm - 5:00pm"
             }
           ],
           "notes": [],
@@ -74575,14 +74427,6 @@
               "end_minutes": 720,
               "overnight": false,
               "display": "8:30am - 12:00pm"
-            },
-            {
-              "start": "13:00",
-              "end": "17:00",
-              "start_minutes": 780,
-              "end_minutes": 1020,
-              "overnight": false,
-              "display": "1:00pm - 5:00pm"
             }
           ],
           "notes": [],
@@ -74598,14 +74442,6 @@
               "end_minutes": 720,
               "overnight": false,
               "display": "8:30am - 12:00pm"
-            },
-            {
-              "start": "13:00",
-              "end": "17:00",
-              "start_minutes": 780,
-              "end_minutes": 1020,
-              "overnight": false,
-              "display": "1:00pm - 5:00pm"
             }
           ],
           "notes": [],
@@ -74621,38 +74457,54 @@
               "end_minutes": 720,
               "overnight": false,
               "display": "8:30am - 12:00pm"
-            },
-            {
-              "start": "13:00",
-              "end": "17:00",
-              "start_minutes": 780,
-              "end_minutes": 1020,
-              "overnight": false,
-              "display": "1:00pm - 5:00pm"
             }
           ],
           "notes": [],
           "is_closed": false
-        },
-        {
-          "day": "Sat",
-          "time_blocks": [
-            {
-              "start": "08:30",
-              "end": "13:00",
-              "start_minutes": 510,
-              "end_minutes": 780,
-              "overnight": false,
-              "display": "8:30am - 1:00pm"
-            }
-          ],
-          "notes": [
-            "(WhatsApp Closed on Sun & PH Only)"
-          ],
-          "is_closed": false
         }
       ],
       "general_notes": []
+    }
+  },
+  {
+    "location": "Tanjong Pagar",
+    "clinic_name": "Clinic Tanjong Pagar",
+    "doctors": [
+      "Dr Loke Yvonne"
+    ],
+    "address": "#02-103, Singapore 081007",
+    "contacts": [
+      "93697878"
+    ],
+    "contact_primary": "93697878",
+    "contact_notes": [],
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Clinic+Tanjong+Pagar%2C+%2302-103%2C+Singapore+081007",
+    "operating_hours_text": [
+      "1:00pm - 5:00pm (WhatsApp Only) Sat: 8:30am - 1:00pm",
+      "Closed on Sun & PH"
+    ],
+    "schedule": {
+      "days": [
+        {
+          "day": "Sun",
+          "time_blocks": [],
+          "notes": [
+            "Closed"
+          ],
+          "is_closed": true
+        },
+        {
+          "day": "PH",
+          "time_blocks": [],
+          "notes": [
+            "Closed"
+          ],
+          "is_closed": true
+        }
+      ],
+      "general_notes": [
+        "1:00pm - 5:00pm (WhatsApp Only) Sat: 8:30am - 1:00pm"
+      ]
     }
   },
   {
@@ -74712,11 +74564,10 @@
     "clinic_name": "(Everton Park Clinic)",
     "doctors": [
       "Dr Melissa Tan Si Hui",
-      "Dr Robyn Hay Joshua",
-      "Dr Sng Wei Rong",
+      "Dr Robyn Hay",
       "Dr Tan Huali Valerie",
-      "Dr Lim Hong Shen Wen",
-      "Dr Nathaniel Ng Li"
+      "Dr Lim Hong Shen",
+      "Dr Nathaniel Ng Li Wen"
     ],
     "address": "#01-41, Singapore 081001",
     "contacts": [
@@ -77089,13 +76940,13 @@
     "doctors": [
       "Dr Tok Ern Lai"
     ],
-    "address": "201D Tampines, Street 21, #01-1143 Singapore, 524201",
+    "address": "201D Tampines, Street 21, #01-1143, Singapore 524201",
     "contacts": [
       "62608801"
     ],
     "contact_primary": "62608801",
     "contact_notes": [],
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Healthway+Medical+%28Tampines+St+21%29%2C+201D+Tampines%2C+Street+21%2C+%2301-1143+Singapore%2C+524201",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Healthway+Medical+%28Tampines+St+21%29%2C+201D+Tampines%2C+Street+21%2C+%2301-1143%2C+Singapore+524201",
     "operating_hours_text": [
       "Mon - Thurs: 8:30am - 1:00pm 2:00pm - 5:00pm 6:00pm - 9:00pm",
       "Fri: 8:30am - 1:00pm 2:00pm - 5:00pm",
@@ -78960,7 +78811,7 @@
   },
   {
     "location": "Tampines",
-    "clinic_name": "OneCare Clinic (Tampines)",
+    "clinic_name": "HMI OneCare Clinic (Tampines)",
     "doctors": [
       "Dr Justin Lee Jian Zhen"
     ],
@@ -78970,7 +78821,7 @@
     ],
     "contact_primary": "64435708",
     "contact_notes": [],
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=OneCare+Clinic+%28Tampines%29%2C+827+Tampines%2C+Street+81%2C+%2301-140%2C+Singapore+520827",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=HMI+OneCare+Clinic+%28Tampines%29%2C+827+Tampines%2C+Street+81%2C+%2301-140%2C+Singapore+520827",
     "operating_hours_text": [
       "Mon - Thurs: 8:00am - 3:00pm 5:00pm - 9:00pm",
       "Fri: 8:00am - 3:00pm",
@@ -79130,7 +78981,7 @@
   },
   {
     "location": "Tampines",
-    "clinic_name": "OneCare Clinic 20 (Tampines MRT)",
+    "clinic_name": "HMI OneCare 20 Clinic (Tampines MRT)",
     "doctors": [
       "Dr Justin Lee Jian Zhen"
     ],
@@ -79140,7 +78991,7 @@
     ],
     "contact_primary": "67853702",
     "contact_notes": [],
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=OneCare+Clinic+20+%28Tampines+MRT%29%2C+Tampines+Central+1%2C+%2301-27%2C+Tampines+MRT+Station%2C+Singapore+529538",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=HMI+OneCare+20+Clinic+%28Tampines+MRT%29%2C+Tampines+Central+1%2C+%2301-27%2C+Tampines+MRT+Station%2C+Singapore+529538",
     "operating_hours_text": [
       "Mon: 8:00am - 3:00pm 5:00pm - 9:30pm",
       "Tues - Fri: 8:00am - 3:00pm 5:00pm - 9:00pm",
@@ -79463,21 +79314,17 @@
     "location": "Tampines",
     "clinic_name": "Our Tampines Family Clinic",
     "doctors": [
-      "Dr Nicholas Ong Wei Rong",
-      "Dr Tan Yan Yuan"
+      "Dr Nicholas Ong Wei Rong"
     ],
-    "address": "622A Tampines, Avenue 12, #01-08, Singapore 521622",
+    "address": "622A Tampines, Avenue 12",
     "contacts": [
-      "69085418",
-      "83083135"
+      "69085418"
     ],
     "contact_primary": "69085418",
     "contact_notes": [],
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Our+Tampines+Family+Clinic%2C+622A+Tampines%2C+Avenue+12%2C+%2301-08%2C+Singapore+521622",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Our+Tampines+Family+Clinic%2C+622A+Tampines%2C+Avenue+12",
     "operating_hours_text": [
-      "Mon - Fri: 8:00am - 2:00pm 5:00pm - 10:00pm (WhatsApp Only) Sat: 2:00pm - 6:00pm",
-      "Sun: 8:00am - 1:00pm",
-      "Closed on PH"
+      "Mon - Fri: 8:00am - 2:00pm 5:00pm - 10:00pm"
     ],
     "schedule": {
       "days": [
@@ -79499,19 +79346,9 @@
               "end_minutes": 1320,
               "overnight": false,
               "display": "5:00pm - 10:00pm"
-            },
-            {
-              "start": "14:00",
-              "end": "18:00",
-              "start_minutes": 840,
-              "end_minutes": 1080,
-              "overnight": false,
-              "display": "2:00pm - 6:00pm"
             }
           ],
-          "notes": [
-            "(WhatsApp Only) Sat:"
-          ],
+          "notes": [],
           "is_closed": false
         },
         {
@@ -79532,19 +79369,9 @@
               "end_minutes": 1320,
               "overnight": false,
               "display": "5:00pm - 10:00pm"
-            },
-            {
-              "start": "14:00",
-              "end": "18:00",
-              "start_minutes": 840,
-              "end_minutes": 1080,
-              "overnight": false,
-              "display": "2:00pm - 6:00pm"
             }
           ],
-          "notes": [
-            "(WhatsApp Only) Sat:"
-          ],
+          "notes": [],
           "is_closed": false
         },
         {
@@ -79565,19 +79392,9 @@
               "end_minutes": 1320,
               "overnight": false,
               "display": "5:00pm - 10:00pm"
-            },
-            {
-              "start": "14:00",
-              "end": "18:00",
-              "start_minutes": 840,
-              "end_minutes": 1080,
-              "overnight": false,
-              "display": "2:00pm - 6:00pm"
             }
           ],
-          "notes": [
-            "(WhatsApp Only) Sat:"
-          ],
+          "notes": [],
           "is_closed": false
         },
         {
@@ -79598,19 +79415,9 @@
               "end_minutes": 1320,
               "overnight": false,
               "display": "5:00pm - 10:00pm"
-            },
-            {
-              "start": "14:00",
-              "end": "18:00",
-              "start_minutes": 840,
-              "end_minutes": 1080,
-              "overnight": false,
-              "display": "2:00pm - 6:00pm"
             }
           ],
-          "notes": [
-            "(WhatsApp Only) Sat:"
-          ],
+          "notes": [],
           "is_closed": false
         },
         {
@@ -79631,43 +79438,10 @@
               "end_minutes": 1320,
               "overnight": false,
               "display": "5:00pm - 10:00pm"
-            },
-            {
-              "start": "14:00",
-              "end": "18:00",
-              "start_minutes": 840,
-              "end_minutes": 1080,
-              "overnight": false,
-              "display": "2:00pm - 6:00pm"
-            }
-          ],
-          "notes": [
-            "(WhatsApp Only) Sat:"
-          ],
-          "is_closed": false
-        },
-        {
-          "day": "Sun",
-          "time_blocks": [
-            {
-              "start": "08:00",
-              "end": "13:00",
-              "start_minutes": 480,
-              "end_minutes": 780,
-              "overnight": false,
-              "display": "8:00am - 1:00pm"
             }
           ],
           "notes": [],
           "is_closed": false
-        },
-        {
-          "day": "PH",
-          "time_blocks": [],
-          "notes": [
-            "Closed"
-          ],
-          "is_closed": true
         }
       ],
       "general_notes": []
@@ -81986,22 +81760,24 @@
     }
   },
   {
-    "location": "Tiong Bahru",
-    "clinic_name": "WhiteCoat Clinic 7 Yong Siak",
+    "location": "Toa Payoh",
+    "clinic_name": "Blessed Care 95 Medical Clinic",
     "doctors": [
-      "Dr Choo Han Jun @"
+      "Dr Cai Yuan Cathryn"
     ],
-    "address": "Yong Siak Street, Singapore 168644",
+    "address": "Lorong 4 Toa Payoh, #01-62, Singapore 310095",
     "contacts": [
-      "69096609"
+      "62224945",
+      "98936888"
     ],
-    "contact_primary": "69096609",
+    "contact_primary": "62224945",
     "contact_notes": [],
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=WhiteCoat+Clinic+7+Yong+Siak%2C+Yong+Siak+Street%2C+Singapore+168644",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Blessed+Care+95+Medical+Clinic%2C+Lorong+4+Toa+Payoh%2C+%2301-62%2C+Singapore+310095",
     "operating_hours_text": [
-      "Mon - Fri: 9:00am - 1:00pm 2:00pm - 6:00pm",
-      "Sat: 9:00am - 1:00pm",
-      "Closed on Sun & PH"
+      "Mon - Fri: 9:00am - 8:30pm (WhatsApp Sat: 9:00am - 4:00pm Only)",
+      "PH (Excluding 9:00am - 1:00pm",
+      "Sun):",
+      "Closed on Sun"
     ],
     "schedule": {
       "days": [
@@ -82010,22 +81786,24 @@
           "time_blocks": [
             {
               "start": "09:00",
-              "end": "13:00",
+              "end": "20:30",
               "start_minutes": 540,
-              "end_minutes": 780,
+              "end_minutes": 1230,
               "overnight": false,
-              "display": "9:00am - 1:00pm"
+              "display": "9:00am - 8:30pm"
             },
             {
-              "start": "14:00",
-              "end": "18:00",
-              "start_minutes": 840,
-              "end_minutes": 1080,
+              "start": "09:00",
+              "end": "16:00",
+              "start_minutes": 540,
+              "end_minutes": 960,
               "overnight": false,
-              "display": "2:00pm - 6:00pm"
+              "display": "9:00am - 4:00pm"
             }
           ],
-          "notes": [],
+          "notes": [
+            "(WhatsApp Sat: Only)"
+          ],
           "is_closed": false
         },
         {
@@ -82033,22 +81811,24 @@
           "time_blocks": [
             {
               "start": "09:00",
-              "end": "13:00",
+              "end": "20:30",
               "start_minutes": 540,
-              "end_minutes": 780,
+              "end_minutes": 1230,
               "overnight": false,
-              "display": "9:00am - 1:00pm"
+              "display": "9:00am - 8:30pm"
             },
             {
-              "start": "14:00",
-              "end": "18:00",
-              "start_minutes": 840,
-              "end_minutes": 1080,
+              "start": "09:00",
+              "end": "16:00",
+              "start_minutes": 540,
+              "end_minutes": 960,
               "overnight": false,
-              "display": "2:00pm - 6:00pm"
+              "display": "9:00am - 4:00pm"
             }
           ],
-          "notes": [],
+          "notes": [
+            "(WhatsApp Sat: Only)"
+          ],
           "is_closed": false
         },
         {
@@ -82056,22 +81836,24 @@
           "time_blocks": [
             {
               "start": "09:00",
-              "end": "13:00",
+              "end": "20:30",
               "start_minutes": 540,
-              "end_minutes": 780,
+              "end_minutes": 1230,
               "overnight": false,
-              "display": "9:00am - 1:00pm"
+              "display": "9:00am - 8:30pm"
             },
             {
-              "start": "14:00",
-              "end": "18:00",
-              "start_minutes": 840,
-              "end_minutes": 1080,
+              "start": "09:00",
+              "end": "16:00",
+              "start_minutes": 540,
+              "end_minutes": 960,
               "overnight": false,
-              "display": "2:00pm - 6:00pm"
+              "display": "9:00am - 4:00pm"
             }
           ],
-          "notes": [],
+          "notes": [
+            "(WhatsApp Sat: Only)"
+          ],
           "is_closed": false
         },
         {
@@ -82079,22 +81861,24 @@
           "time_blocks": [
             {
               "start": "09:00",
-              "end": "13:00",
+              "end": "20:30",
               "start_minutes": 540,
-              "end_minutes": 780,
+              "end_minutes": 1230,
               "overnight": false,
-              "display": "9:00am - 1:00pm"
+              "display": "9:00am - 8:30pm"
             },
             {
-              "start": "14:00",
-              "end": "18:00",
-              "start_minutes": 840,
-              "end_minutes": 1080,
+              "start": "09:00",
+              "end": "16:00",
+              "start_minutes": 540,
+              "end_minutes": 960,
               "overnight": false,
-              "display": "2:00pm - 6:00pm"
+              "display": "9:00am - 4:00pm"
             }
           ],
-          "notes": [],
+          "notes": [
+            "(WhatsApp Sat: Only)"
+          ],
           "is_closed": false
         },
         {
@@ -82102,37 +81886,24 @@
           "time_blocks": [
             {
               "start": "09:00",
-              "end": "13:00",
+              "end": "20:30",
               "start_minutes": 540,
-              "end_minutes": 780,
+              "end_minutes": 1230,
               "overnight": false,
-              "display": "9:00am - 1:00pm"
+              "display": "9:00am - 8:30pm"
             },
             {
-              "start": "14:00",
-              "end": "18:00",
-              "start_minutes": 840,
-              "end_minutes": 1080,
-              "overnight": false,
-              "display": "2:00pm - 6:00pm"
-            }
-          ],
-          "notes": [],
-          "is_closed": false
-        },
-        {
-          "day": "Sat",
-          "time_blocks": [
-            {
               "start": "09:00",
-              "end": "13:00",
+              "end": "16:00",
               "start_minutes": 540,
-              "end_minutes": 780,
+              "end_minutes": 960,
               "overnight": false,
-              "display": "9:00am - 1:00pm"
+              "display": "9:00am - 4:00pm"
             }
           ],
-          "notes": [],
+          "notes": [
+            "(WhatsApp Sat: Only)"
+          ],
           "is_closed": false
         },
         {
@@ -82142,17 +81913,12 @@
             "Closed"
           ],
           "is_closed": true
-        },
-        {
-          "day": "PH",
-          "time_blocks": [],
-          "notes": [
-            "Closed"
-          ],
-          "is_closed": true
         }
       ],
-      "general_notes": []
+      "general_notes": [
+        "PH (Excluding 9:00am - 1:00pm",
+        "Sun):"
+      ]
     }
   },
   {
@@ -82770,8 +82536,9 @@
     "contact_notes": [],
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Finest+Health+19+Medical+Centre%2C+Toa+Payoh+Lorong+7%2C+%2301-268%2C+Singapore+310019",
     "operating_hours_text": [
-      "Mon & Wed: 8:30am - 12:30pm 7:00pm - 10:00pm",
-      "Tues, Thurs, Fri 8:30am - 12:30pm (WhatsApp & Sat: Only) Closed on Sun & PH"
+      "Mon & Wed: 8:30am - 12:30pm 7:00pm - 10:00pm (WhatsApp Only) 8:30am - 12:30pm",
+      "Tues, Thurs, Fri & Sat:",
+      "Closed on Sun & PH"
     ],
     "schedule": {
       "days": [
@@ -82793,14 +82560,7 @@
               "end_minutes": 1320,
               "overnight": false,
               "display": "7:00pm - 10:00pm"
-            }
-          ],
-          "notes": [],
-          "is_closed": false
-        },
-        {
-          "day": "Tues",
-          "time_blocks": [
+            },
             {
               "start": "08:30",
               "end": "12:30",
@@ -82811,7 +82571,7 @@
             }
           ],
           "notes": [
-            "(WhatsApp & Sat: Only) Closed on Sun & PH"
+            "(WhatsApp Only)"
           ],
           "is_closed": false
         },
@@ -82833,14 +82593,7 @@
               "end_minutes": 1320,
               "overnight": false,
               "display": "7:00pm - 10:00pm"
-            }
-          ],
-          "notes": [],
-          "is_closed": false
-        },
-        {
-          "day": "Thurs",
-          "time_blocks": [
+            },
             {
               "start": "08:30",
               "end": "12:30",
@@ -82851,26 +82604,25 @@
             }
           ],
           "notes": [
-            "(WhatsApp & Sat: Only) Closed on Sun & PH"
+            "(WhatsApp Only)"
           ],
           "is_closed": false
         },
         {
-          "day": "Fri",
-          "time_blocks": [
-            {
-              "start": "08:30",
-              "end": "12:30",
-              "start_minutes": 510,
-              "end_minutes": 750,
-              "overnight": false,
-              "display": "8:30am - 12:30pm"
-            }
-          ],
+          "day": "Sun",
+          "time_blocks": [],
           "notes": [
-            "(WhatsApp & Sat: Only) Closed on Sun & PH"
+            "Closed"
           ],
-          "is_closed": false
+          "is_closed": true
+        },
+        {
+          "day": "PH",
+          "time_blocks": [],
+          "notes": [
+            "Closed"
+          ],
+          "is_closed": true
         }
       ],
       "general_notes": []
@@ -87112,7 +86864,7 @@
     "operating_hours_text": [
       "Mon - Fri: 8:30am - 12:30pm 1:30pm - 4:30pm 5:00pm - 9:00pm",
       "Sat & Sun: 8:30am - 12:30pm",
-      "PH: 8:30am 12:30pmS"
+      "PH: 8:30am - 12:30pm"
     ],
     "schedule": {
       "days": [
@@ -87303,10 +87055,17 @@
         },
         {
           "day": "PH",
-          "time_blocks": [],
-          "notes": [
-            "8:30am 12:30pmS"
+          "time_blocks": [
+            {
+              "start": "08:30",
+              "end": "12:30",
+              "start_minutes": 510,
+              "end_minutes": 750,
+              "overnight": false,
+              "display": "8:30am - 12:30pm"
+            }
           ],
+          "notes": [],
           "is_closed": false
         }
       ],
@@ -88372,7 +88131,8 @@
     "clinic_name": "Virtue Family Clinic (Woodlands)",
     "doctors": [
       "Dr Ang Wen Guang Benson",
-      "Dr Liong Soo Sian"
+      "Dr Liong Soo Sian",
+      "Dr Livia Liang"
     ],
     "address": "111 Woodlands, Street 13, #01-86, Singapore 730111",
     "contacts": [
@@ -92143,9 +91903,9 @@
   },
   {
     "location": "Yishun",
-    "clinic_name": "OneCare Clinic 18 (Junction 9)",
+    "clinic_name": "HMI OneCare 18 Clinic (Junction",
     "doctors": [
-      "Dr Chow Yong Sheng"
+      "Dr Chow Yong Sheng 9)"
     ],
     "address": "Yishun Avenue 9, #01-35, Junction 9 Shopping Mall, Singapore 768897",
     "contacts": [
@@ -92153,7 +91913,7 @@
     ],
     "contact_primary": "65139351",
     "contact_notes": [],
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=OneCare+Clinic+18+%28Junction+9%29%2C+Yishun+Avenue+9%2C+%2301-35%2C+Junction+9+Shopping+Mall%2C+Singapore+768897",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=HMI+OneCare+18+Clinic+%28Junction%2C+Yishun+Avenue+9%2C+%2301-35%2C+Junction+9+Shopping+Mall%2C+Singapore+768897",
     "operating_hours_text": [
       "Mon: 8:00am - 3:00pm 5.30pm - 9:30pm",
       "Tues - Fri: 8:00am - 3:00pm 5.30pm - 9:00pm",
@@ -92337,7 +92097,7 @@
   },
   {
     "location": "Yishun",
-    "clinic_name": "OneCare Clinic 431 (Yishun)",
+    "clinic_name": "HMI OneCare 431 Clinic (Yishun)",
     "doctors": [
       "Dr Chow Yong Sheng"
     ],
@@ -92347,7 +92107,7 @@
     ],
     "contact_primary": "63342373",
     "contact_notes": [],
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=OneCare+Clinic+431+%28Yishun%29%2C+Yishun+Avenue+1%2C+%2301-04%2C+Singapore+760431",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=HMI+OneCare+431+Clinic+%28Yishun%29%2C+Yishun+Avenue+1%2C+%2301-04%2C+Singapore+760431",
     "operating_hours_text": [
       "Mon: 8:30am - 3:30pm 6:00pm - 9:30pm",
       "Tues - Fri: 8:30am - 3:30pm 6:00pm - 9:00pm",
@@ -94524,7 +94284,7 @@
   },
   {
     "location": "Yishun",
-    "clinic_name": "618 Medical Clinic (Yishun)",
+    "clinic_name": "Medical Clinic 618 (Yishun)",
     "doctors": [
       "Dr Lis Hosanna 57"
     ],
@@ -94534,7 +94294,7 @@
     ],
     "contact_primary": "62353490",
     "contact_notes": [],
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=618+Medical+Clinic+%28Yishun%29%2C+Yishun+Ring+Road%2C+%2301-3238%2C+Singapore+760618",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Medical+Clinic+618+%28Yishun%29%2C+Yishun+Ring+Road%2C+%2301-3238%2C+Singapore+760618",
     "operating_hours_text": [
       "Mon - Thurs: 8:00am - 1:00pm 6:00pm - 9:00pm",
       "Fri & Sat: 8:00am - 1:00pm",
